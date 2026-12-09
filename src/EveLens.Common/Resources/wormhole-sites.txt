@@ -1,0 +1,315 @@
+# Wormhole combat sites: value, waves, sleeper stats and blue-loot drops.
+# Source: whdbx_web (MIT) - github.com/sergelevin/whdbx_web
+#   signatures.sql + signature_waves.sql + sleepers.sql
+# Loot valued at CCP fixed NPC buy prices: ACD 1.5M, NNA 0.2M, SDL 0.5M, SDAI 5M.
+# EHP = shield/(1-avgShieldRes) + armor/(1-avgArmorRes) + hull, as WHDBX computes it.
+# Generated: 2026-12-08 | classes 1-6, combat only.
+# Format:
+#   S <siteId> <class> <iskPerRun> <minutesPerRun:0=not measured> <name>
+#   W <siteId> <wave> <sleeperName> <count> <abilityCodes> <isCapital>
+#   N <sleeperName> <kind> <dps> <ehp> <orbitMetres>
+#   L <sleeperName> <acd> <nna> <sdl> <sdai>
+#   ability codes: w web, n neut, d disruptor, s scram, r remote rep,
+#                  t next-wave trigger, R random, Z despawn, D container, T on-attack
+S	4	1	12000000	0	The Line
+W	4	1	Awakened Watchman	1	nt	0
+W	4	1	Emergent Patroller	4		0
+W	4	1	Emergent Watchman	3	n	0
+W	4	2	Awakened Patroller	2	t	0
+W	4	2	Emergent Escort	3	w	0
+W	4	3	Awakened Watchman	5	n	0
+S	2	1	10400000	0	Perimeter Camp
+W	2	1	Emergent Patroller	4		0
+W	2	1	Emergent Watchman	2	nt	0
+W	2	1	Vigilant Sentry Tower	2		0
+W	2	2	Awakened Patroller	1	t	0
+W	2	2	Emergent Patroller	5		0
+W	2	2	Emergent Watchman	3	n	0
+W	2	3	Awakened Patroller	2		0
+W	2	3	Awakened Watchman	1	n	0
+W	2	3	Emergent Patroller	2		0
+S	3	1	9000000	0	Phase Catalyst Node
+W	3	1	Emergent Watchman	4		0
+W	3	1	Emergent Escort	2	wt	0
+W	3	1	Vigilant Sentry Tower	4		0
+W	3	2	Awakened Patroller	2		0
+W	3	2	Awakened Escort	1	t	0
+W	3	3	Emergent Patroller	6		0
+W	3	3	Emergent Watchman	3	n	0
+S	1	1	8600000	0	Perimeter Ambush Point
+W	1	1	Awakened Escort	1	t	0
+W	1	1	Emergent Escort	1	w	0
+W	1	1	Vigilant Sentry Tower	2		0
+W	1	2	Awakened Escort	2	t	0
+W	1	2	Emergent Patroller	3		0
+W	1	3	Awakened Patroller	2		0
+W	1	3	Awakened Escort	2		0
+S	12	2	15900000	0	Sleeper Data Sanctuary
+W	12	1	Awakened Escort	2	t	0
+W	12	1	Emergent Patroller	3		0
+W	12	1	Vigilant Sentry Tower	3		0
+W	12	2	Sleepless Escort	1	t	0
+W	12	2	Emergent Escort	5	w	0
+W	12	3	Sleepless Escort	1	t	0
+W	12	4	Sleepless Outguard	1	n	0
+S	10	2	15600000	0	Perimeter Hangar
+W	10	1	Awakened Patroller	3	t	0
+W	10	1	Emergent Watchman	2	n	0
+W	10	2	Sleepless Watchman	1		0
+W	10	2	Awakened Escort	2	t	0
+W	10	3	Sleepless Escort	1		0
+W	10	3	Awakened Escort	2		0
+S	11	2	15600000	0	The Ruins of Enclave Cohort 27
+W	11	1	Sleepless Patroller	1		0
+W	11	1	Emergent Patroller	6	t	0
+W	11	2	Awakened Patroller	5	t	0
+W	11	2	Emergent Watchman	1	n	0
+W	11	3	Sleepless Escort	1		0
+S	9	2	12500000	0	Perimeter Checkpoint
+W	9	1	Awakened Patroller	3	t	0
+W	9	1	Emergent Patroller	2		0
+W	9	1	Vigilant Sentry Tower	2		0
+W	9	2	Awakened Patroller	2	t	0
+W	9	2	Awakened Escort	2	w	0
+W	9	3	Sleepless Patroller	1		0
+W	9	3	Emergent Patroller	2		0
+S	19	3	52300000	0	Solar Cell
+W	19	1	Sleepless Defender	1	wR	0
+W	19	1	Awakened Upholder	1	wn	0
+W	19	1	Emergent Preserver	1	wndt	0
+W	19	2	Awakened Defender	2		0
+W	19	2	Awakened Upholder	1	wn	0
+W	19	2	Emergent Defender	2	w	0
+W	19	2	Emergent Upholder	2	nrt	0
+W	19	3	Sleepless Defender	1	w	0
+W	19	3	Sleepless Preserver	1	rZ	0
+W	19	3	Awakened Defender	2		0
+S	18	3	45100000	0	Outpost Frontier Stronghold
+W	18	1	Sleepless Defender	1	wt	0
+W	18	1	Wakeful Sentry Tower	3		0
+W	18	2	Awakened Defender	4	t	0
+W	18	3	Sleepless Defender	2	wZ	0
+W	18	3	Emergent Defender	4	w	0
+S	20	3	44500000	0	The Oruze Construct
+W	20	1	Awakened Upholder	4	wnt	0
+W	20	1	Awakened Preserver	1	rR	0
+W	20	1	Wakeful Sentry Tower	2		0
+W	20	2	Sleepless Defender	1	wt	0
+W	20	2	Emergent Defender	4	w	0
+W	20	3	Sleepless Upholder	1	n	0
+W	20	3	Awakened Preserver	2	rZ	0
+S	17	3	41100000	0	Fortification Frontier Stronghold
+W	17	1	Awakened Defender	2	t	0
+W	17	1	Emergent Defender	2	w	0
+W	17	2	Awakened Defender	2		0
+W	17	2	Awakened Upholder	2	wnt	0
+W	17	3	Sleepless Upholder	1	n	0
+W	17	3	Awakened Defender	2		0
+W	17	3	Awakened Upholder	1	wn	0
+W	17	3	Awakened Preserver	1	rZ	0
+S	26	4	92300000	0	Frontier Command Post
+W	26	1	Emergent Defender	4	w	0
+W	26	1	Emergent Preserver	4	wndt	0
+W	26	1	Wakeful Sentry Tower	5		0
+W	26	2	Sleepless Defender	2	w	0
+W	26	2	Awakened Defender	6	t	0
+W	26	2	Emergent Upholder	4	nr	0
+W	26	3	Sleepless Preserver	3	r	0
+W	26	3	Awakened Defender	2		0
+W	26	3	Awakened Preserver	2	r	0
+S	25	4	86700000	0	Frontier Barracks
+W	25	1	Sleepless Upholder	1	n	0
+W	25	1	Sleepless Preserver	1	rt	0
+W	25	2	Sleepless Upholder	3	nt	0
+W	25	2	Awakened Preserver	2	r	0
+W	25	3	Sleepless Preserver	2	r	0
+W	25	3	Awakened Preserver	4	r	0
+W	25	3	Emergent Preserver	3	wnd	0
+S	28	4	86100000	0	Sleeper Information Sanctum
+W	28	1	Sleepless Preserver	2	t	0
+W	28	1	Awakened Upholder	2	wn	0
+W	28	1	Emergent Upholder	2	nr	0
+W	28	2	Sleepless Defender	3	w	0
+W	28	2	Sleepless Safeguard	1	wndt	0
+W	28	3	Awakened Upholder	2	wn	0
+W	28	3	Awakened Preserver	2	r	0
+W	28	3	Emergent Upholder	3	nr	0
+W	28	3	Emergent Preserver	2	wnd	0
+S	27	4	56800000	0	Integrated Terminus
+W	27	1	Awakened Defender	4	t	0
+W	27	1	Emergent Upholder	3	nr	0
+W	27	1	Wakeful Sentry Tower	4		0
+W	27	2	Awakened Upholder	4	wnt	0
+W	27	2	Awakened Preserver	2	r	0
+W	27	2	Emergent Preserver	2	wnd	0
+W	27	3	Sleepless Safeguard	1	wnd	0
+W	27	3	Emergent Defender	4	w	0
+W	27	3	Emergent Upholder	2	nr	0
+S	33	5	253400000	0	Core Garrison
+W	33	1	Awakened Sentinel	5	wt	0
+W	33	1	Emergent Sentinel	5	wd	0
+W	33	1	Restless Sentry Tower	3		0
+W	33	1	Upgraded Avenger	3	wns	1
+W	33	2	Sleepless Sentinel	3	wnd	0
+W	33	2	Emergent Keeper	6	nrt	0
+W	33	3	Sleepless Sentinel	3	wndt	0
+W	33	3	Awakened Sentinel	5	wD	0
+W	33	3	Awakened Keeper	3	wnd	0
+W	33	4	Sleepless Keeper	2	n	0
+W	33	4	Awakened Sentinel	2	w	0
+W	33	4	Emergent Warden	3	wnd	0
+S	34	5	234900000	0	Core Stronghold
+W	34	1	Emergent Sentinel	4	wdt	0
+W	34	1	Restless Sentry Tower	6		0
+W	34	1	Upgraded Avenger	3	wns	1
+W	34	2	Sleepless Keeper	2	n	0
+W	34	2	Sleepless Warden	2	rt	0
+W	34	3	Awakened Sentinel	7	wt	0
+W	34	3	Emergent Warden	6	wnd	0
+W	34	4	Sleepless Keeper	2	nD	0
+W	34	4	Sleepless Warden	3	r	0
+W	34	4	Awakened Warden	4	r	0
+S	35	5	164700000	0	Oruze Osobnyk
+W	35	1	Sleepless Sentinel	3	wndt	0
+W	35	1	Sleepless Keeper	1	nR	0
+W	35	1	Emergent Sentinel	4	wd	0
+W	35	1	Upgraded Avenger	3	wns	1
+W	35	2	Sleepless Guardian	1	wndt	0
+W	35	2	Awakened Sentinel	6	w	0
+W	35	3	Awakened Warden	3	r	0
+W	35	3	Emergent Keeper	4	nrD	0
+W	35	3	Emergent Warden	2	wnd	0
+S	36	5	146900000	0	Quarantine Area
+W	36	1	Emergent Escort	3	w	0
+W	36	1	Sleepless Sentinel	1	wnd	0
+W	36	1	Awakened Keeper	2	wnd	0
+W	36	1	Restless Sentry Tower	4		0
+W	36	1	Upgraded Avenger	3	wns	1
+W	36	2	Sleepless Sentinel	2	wnd	0
+W	36	2	Awakened Sentinel	4	w	0
+W	36	3	Sleepless Keeper	2	nD	0
+W	36	3	Awakened Warden	3	r	0
+W	36	3	Emergent Sentinel	5	wd	0
+S	42	6	445600000	0	Core Bastion
+W	42	1	Sleepless Sentinel	2	wnd	0
+W	42	1	Awakened Sentinel	3	w	0
+W	42	1	Awakened Keeper	3	wnd	0
+W	42	1	Awakened Warden	3	r	0
+W	42	1	Emergent Sentinel	3	w	0
+W	42	1	Emergent Keeper	3	nrt	0
+W	42	1	Restless Sentry Tower	3		0
+W	42	1	Upgraded Avenger	4	wns	1
+W	42	2	Sleepless Keeper	4	n	0
+W	42	2	Awakened Sentinel	4	w	0
+W	42	2	Awakened Warden	4	rt	0
+W	42	3	Sleepless Guardian	4	wndt	0
+W	42	3	Awakened Warden	5	r	0
+W	42	3	Emergent Warden	6	wnd	0
+W	42	4	Sleepless Sentinel	4	wnd	0
+W	42	4	Sleepless Guardian	2	wndD	0
+S	44	6	363200000	0	The Mirror
+W	44	1	Sleepless Sentinel	2	wnd	0
+W	44	1	Sleepless Warden	3	rt	0
+W	44	1	Awakened Warden	4	r	0
+W	44	1	Emergent Warden	6	wnd	0
+W	44	1	Restless Sentry Tower	6		0
+W	44	1	Upgraded Avenger	4	wns	1
+W	44	2	Sleepless Keeper	2	n	0
+W	44	2	Sleepless Guardian	3	wndt	0
+W	44	2	Emergent Sentinel	6	wd	0
+W	44	3	Sleepless Keeper	4	n	0
+W	44	3	Awakened Keeper	4	wnd	0
+W	44	3	Awakened Warden	4	r	0
+W	44	3	Emergent Keeper	4	nr	0
+W	44	3	Emergent Warden	4	wnd	0
+S	41	6	310100000	0	Core Citadel
+W	41	1	Sleepless Sentinel	1	wnd	0
+W	41	1	Sleepless Keeper	1	n	0
+W	41	1	Sleepless Warden	1	rt	0
+W	41	1	Upgraded Avenger	4	wns	1
+W	41	2	Sleepless Sentinel	3	wnd	0
+W	41	2	Sleepless Warden	1	rt	0
+W	41	2	Emergent Keeper	8	nr	0
+W	41	3	Sleepless Keeper	3	nt	0
+W	41	3	Sleepless Warden	3	r	0
+W	41	3	Emergent Keeper	8	nr	0
+W	41	4	Sleepless Guardian	2	wnd	0
+W	41	4	Emergent Keeper	6	nrD	0
+S	43	6	291800000	0	Strange Energy Readings
+W	43	1	Sleepless Keeper	2	n	0
+W	43	1	Awakened Warden	5	rt	0
+W	43	1	Emergent Keeper	5	nr	0
+W	43	1	Upgraded Avenger	4	wns	1
+W	43	2	Sleepless Guardian	3	wndt	0
+W	43	2	Awakened Keeper	6	wnd	0
+W	43	3	Sleepless Keeper	5	n	0
+W	43	3	Awakened Warden	4	r	0
+W	43	3	Emergent Keeper	6	nr	0
+N	Sleepless Patroller	battleship	230	90000	19000
+N	Sleepless Watchman	battleship	306	40286	65000
+N	Sleepless Escort	battleship	182	61333	55000
+N	Sleepless Outguard	battleship	344	112500	15000
+N	Awakened Patroller	cruiser	40	19167	15000
+N	Awakened Watchman	cruiser	30	8750	30000
+N	Awakened Escort	cruiser	54	12000	45000
+N	Emergent Patroller	frigate	18	3000	8000
+N	Emergent Watchman	frigate	14	2000	5000
+N	Emergent Escort	frigate	24	1300	5000
+N	Vigilant Sentry Tower	sentry	52	10833	0
+N	Sleepless Defender	battleship	322	94000	19000
+N	Sleepless Upholder	battleship	430	56400	65000
+N	Sleepless Preserver	battleship	256	85867	55000
+N	Sleepless Safeguard	battleship	482	164868	15000
+N	Awakened Defender	cruiser	56	26833	15000
+N	Awakened Upholder	cruiser	42	12250	30000
+N	Awakened Preserver	cruiser	76	16800	45000
+N	Emergent Defender	frigate	24	4200	6500
+N	Emergent Upholder	frigate	18	2800	5000
+N	Emergent Preserver	frigate	32	1820	5000
+N	Wakeful Sentry Tower	sentry	74	15167	0
+N	Sleepless Sentinel	battleship	412	147714	19000
+N	Sleepless Keeper	battleship	550	88629	65000
+N	Sleepless Warden	battleship	328	134933	55000
+N	Sleepless Guardian	battleship	618	259079	35000
+N	Awakened Sentinel	cruiser	72	42167	15000
+N	Awakened Keeper	cruiser	54	19250	30000
+N	Awakened Warden	cruiser	98	26400	45000
+N	Emergent Sentinel	frigate	32	6600	6500
+N	Emergent Keeper	frigate	24	4080	5000
+N	Emergent Warden	frigate	42	2860	5000
+N	Restless Sentry Tower	sentry	94	23833	0
+N	Upgraded Avenger	battleship	1280	1202632	20000
+L	Sleepless Patroller	0	2	7	0
+L	Sleepless Watchman	0	2	7	0
+L	Sleepless Escort	0	2	7	0
+L	Sleepless Outguard	1	2	2	0
+L	Awakened Patroller	0	0	2	0
+L	Awakened Watchman	0	0	2	0
+L	Awakened Escort	0	0	2	0
+L	Emergent Patroller	0	2	0	0
+L	Emergent Watchman	0	2	0	0
+L	Emergent Escort	0	2	0	0
+L	Vigilant Sentry Tower	0	0	0	0
+L	Sleepless Defender	1	4	4	1
+L	Sleepless Upholder	1	4	4	1
+L	Sleepless Preserver	1	4	4	1
+L	Sleepless Safeguard	4	2	2	1
+L	Awakened Defender	1	2	2	0
+L	Awakened Upholder	1	2	2	0
+L	Awakened Preserver	1	2	2	0
+L	Emergent Defender	0	2	2	0
+L	Emergent Upholder	0	2	2	0
+L	Emergent Preserver	0	2	2	0
+L	Wakeful Sentry Tower	0	0	0	0
+L	Sleepless Sentinel	3	2	2	2
+L	Sleepless Keeper	3	2	2	2
+L	Sleepless Warden	3	2	2	2
+L	Sleepless Guardian	3	2	2	3
+L	Awakened Sentinel	2	4	4	0
+L	Awakened Keeper	2	4	4	0
+L	Awakened Warden	2	4	4	0
+L	Emergent Sentinel	0	4	4	0
+L	Emergent Keeper	0	4	4	0
+L	Emergent Warden	0	4	4	0
+L	Restless Sentry Tower	0	0	0	0
+L	Upgraded Avenger	1	2	2	2

@@ -261,3 +261,5 @@ docs/
 # Proprietary render runtime (separate product, never part of the GPL codebase).
 # Lives in its own private repo; EveLens only ships the open protocol client.
 tools/skinr-pipeline/
+# Sleeper hull/EWAR icons for the wormhole site dialog (from WHDBX, MIT).
+!src/EveLens.Avalonia/Assets/SleeperIcons/*.png

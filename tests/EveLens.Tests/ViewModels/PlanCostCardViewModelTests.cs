@@ -51,10 +51,23 @@ namespace EveLens.Tests.ViewModels
         public void InjectorCount_ComputedCorrectly()
         {
             var vm = new PlanCostCardViewModel(CreateAggregator());
-            // 1,000,000 SP needed at < 5M SP bracket = 500K per injector = 2 injectors
+            // 1,000,000 SP needed from 0: the first injector gives 500k, the second 400k
+            // (900k total — still short), so a third one is required.
             vm.TotalMissingSP = 1_000_000;
             vm.CharacterTotalSP = 0;
-            vm.InjectorCount.Should().Be(2);
+            vm.InjectorCount.Should().Be(3);
+            vm.Dispose();
+        }
+
+        [Fact]
+        public void InjectorCount_CrossesBracketBoundary_MidBatch()
+        {
+            var vm = new PlanCostCardViewModel(CreateAggregator());
+            // Starting at 4.9M the first injector grants 500k (5.4M), the rest only 400k.
+            // Dividing once by the starting bracket would answer 2; iterating gives 3.
+            vm.CharacterTotalSP = 4_900_000;
+            vm.TotalMissingSP = 1_000_000;
+            vm.InjectorCount.Should().Be(3);
             vm.Dispose();
         }
 

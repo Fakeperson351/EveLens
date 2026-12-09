@@ -1,4 +1,4 @@
-﻿# Main Window
+# Main Window
 Menu.File = File
 Menu.Plans = Plans
 Menu.Tools = Tools
@@ -346,6 +346,16 @@ PlanEditor.Of = of
 PlanEditor.Remaining = remaining
 PlanEditor.NextIn = Next in
 PlanEditor.Injectors = injectors
+PlanEditor.InjectorsCost.Title = Plan cost in injectors
+PlanEditor.InjectorsCost.NoDeficit = This plan needs no injectors.
+PlanEditor.InjectorsCost.SourceLive = Jita 4-4 sell order
+PlanEditor.InjectorsCost.SourceFallback = Default estimate - ESI unavailable
+PlanEditor.InjectorsCost.SitesTitle = Sites to farm
+PlanEditor.InjectorsCost.NoSites = Tick at least one class to see the site plan.
+PlanEditor.InjectorsCost.WavesTitle = Waves
+PlanEditor.InjectorsCost.LootTitle = Blue loot
+PlanEditor.InjectorsCost.TotalsTitle = Totals
+PlanEditor.InjectorsCost.CapitalTitle = Capital escalation
 PlanEditor.CopyToClipboard = Copy to Clipboard
 PlanEditor.SaveToFile = Save to File...
 PlanEditor.FromClipboard = From Clipboard (EFT/XML/DNA)
@@ -961,3 +971,9 @@ MacInstall.Fix = Fix and Relaunch
 MacInstall.NotNow = Not Now
 MacInstall.HealFailed = The repair did not complete. Please quit EveLens, drag EveLens.app into the Applications folder using Finder, and start it from there.
 MacInstall.UpdateRefused = EveLens is running from a read-only macOS security copy (App Translocation), so the update cannot install itself. Use the repair offered at startup, or drag EveLens.app into Applications with Finder and relaunch — the downloaded update will then install automatically.
+Omega.MenuItem = Set Omega expiry...
+Omega.SetTitle = Omega time runs out
+Omega.SetHint = ESI does not report subscription state, so enter the last day of Omega time as yyyy-MM-dd.
+Omega.Clear = Clear
+Omega.DaysLeftFmt = Ω {0} d
+Omega.Expired = Ω expired

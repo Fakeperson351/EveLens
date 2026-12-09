@@ -1,4 +1,4 @@
-﻿# Main Window — 主窗口
+# Main Window — 主窗口
 Menu.File = 文件
 Menu.Plans = 训练计划
 Menu.Tools = 工具
@@ -346,6 +346,16 @@ PlanEditor.Of = /
 PlanEditor.Remaining = 剩余
 PlanEditor.NextIn = 下次于
 PlanEditor.Injectors = 注入器
+PlanEditor.InjectorsCost.Title = 注入器费用计算
+PlanEditor.InjectorsCost.NoDeficit = 此计划不需要注入器。
+PlanEditor.InjectorsCost.SourceLive = 吉他 4-4 卖单
+PlanEditor.InjectorsCost.SourceFallback = 默认估算 - 无法连接 ESI
+PlanEditor.InjectorsCost.SitesTitle = 可刷的异常空间
+PlanEditor.InjectorsCost.NoSites = 请至少勾选一个等级以查看刷取计划。
+PlanEditor.InjectorsCost.WavesTitle = 波次
+PlanEditor.InjectorsCost.LootTitle = 蓝色战利品
+PlanEditor.InjectorsCost.TotalsTitle = 总计
+PlanEditor.InjectorsCost.CapitalTitle = 超旗舰升级波
 PlanEditor.CopyToClipboard = 复制到剪贴板
 PlanEditor.SaveToFile = 保存到文件…
 PlanEditor.FromClipboard = 从剪贴板（EFT/XML/DNA）
@@ -927,3 +937,9 @@ MacInstall.Fix = 修复并重新启动
 MacInstall.NotNow = 暂不处理
 MacInstall.HealFailed = 修复未能完成。请退出 EveLens，使用 Finder 将 EveLens.app 拖入“应用程序”文件夹，然后从那里启动。
 MacInstall.UpdateRefused = EveLens 正在从 macOS 的只读安全副本（App Translocation）运行，因此更新无法自行安装。请使用启动时提供的修复功能，或使用 Finder 将 EveLens.app 拖入“应用程序”文件夹后重新启动——已下载的更新随后会自动安装。
+Omega.MenuItem = 设置欧米伽到期日...
+Omega.SetTitle = 欧米伽到期
+Omega.SetHint = ESI 不提供订阅状态，请以 yyyy-MM-dd 输入欧米伽的最后一天。
+Omega.Clear = 清除
+Omega.DaysLeftFmt = Ω {0} 天
+Omega.Expired = Ω 已到期

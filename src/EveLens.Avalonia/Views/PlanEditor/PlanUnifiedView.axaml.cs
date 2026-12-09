@@ -8,6 +8,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Diagnostics;
 using System.Linq;
+using System.Threading.Tasks;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Controls.Primitives;
@@ -3031,16 +3032,94 @@ namespace EveLens.Avalonia.Views.PlanEditor
             Character? character = _viewModel.Character;
             long characterSP = (character as Character)?.SkillPoints ?? 0;
             long missingSP = stats.TotalSkillPoints;
-            if (missingSP > 0 && characterSP > 0)
+            // A brand-new character has 0 SP and is exactly the case worth pricing, so no guard on
+            // characterSP: the calculator handles it with the lowest bracket.
+            if (missingSP > 0)
             {
-                int spPerInjector = SkillInjectors.SkillPointsPerLargeInjector(characterSP);
-                int injectorCount = (int)Math.Ceiling((double)missingSP / spPerInjector);
-                double costBillions = injectorCount * 0.9;
-                InjectorText.Text = $"~{injectorCount} {Loc.Get("PlanEditor.Injectors")} (~{costBillions:F1}B {Loc.Get("Eve.ISK")})";
+                // Counted by iteration, not by division: the bracket changes as SP is injected.
+                int injectorCount = SkillInjectors.Plan(InjectorKind.Large, characterSP, missingSP).TotalCount;
+
+                // Live price from official ESI (one-hour cache). Until the first fetch lands the
+                // row still shows a ballpark instead of an empty cost.
+                double injectorPrice = AppServices.InjectorPrices.GetPrice(
+                    InjectorPriceService.LargeSkillInjectorTypeId);
+                bool priceIsLive = injectorPrice > 0;
+                if (!priceIsLive)
+                    injectorPrice = FallbackInjectorPrice;
+
+                double costBillions = injectorCount * injectorPrice / 1_000_000_000d;
+                InjectorBadge.Content = $"~{injectorCount} {Loc.Get("PlanEditor.Injectors")} · " +
+                                        $"{costBillions:F1}B {Loc.Get("Eve.ISK")}";
+                InjectorBadge.IsVisible = true;
+
+                if (!priceIsLive)
+                    RequestInjectorPriceRefresh();
             }
             else
             {
-                InjectorText.Text = string.Empty;
+                InjectorBadge.IsVisible = false;
+            }
+        }
+
+        /// <summary>
+        /// Ballpark injector price used until the first live ESI price arrives. Roughly the
+        /// December 2026 Jita value; it only ever shows for the first seconds of a session.
+        /// </summary>
+        private const double FallbackInjectorPrice = 691_000_000d;
+
+        /// <summary>
+        /// Asks for a price refresh in the background. The service no-ops while the cache is fresh
+        /// or a failed attempt is still cooling down, so repeated header updates cannot storm ESI.
+        /// </summary>
+        private void RequestInjectorPriceRefresh() => _ = RefreshInjectorPriceAsync();
+
+        private async Task RefreshInjectorPriceAsync()
+        {
+            try
+            {
+                if (await AppServices.InjectorPrices.RefreshAsync().ConfigureAwait(true))
+                    UpdateStatsHeader();
+            }
+            catch
+            {
+                // An estimate must never surface a fetch failure to the user.
+            }
+        }
+
+        /// <summary>
+        /// Opens the modal cost breakdown for the current plan. The header chip stays a summary
+        /// so the band above the skill list does not grow into a financial report.
+        /// </summary>
+        private async void OnInjectorBadgeClick(object? sender, RoutedEventArgs e)
+        {
+            try
+            {
+                if (_viewModel == null)
+                    return;
+
+                if (TopLevel.GetTopLevel(this) is not Window owner)
+                    return;
+
+                PlanEntryStats stats = _viewModel.PlanStats;
+                Character? character = _viewModel.Character as Character;
+                DateTime? finishUtc = stats.TrainingTime > TimeSpan.Zero
+                    ? PlanSchedule.CompletionDate(DateTime.UtcNow, stats.TrainingTime)
+                    : null;
+
+                var viewModel = new InjectorCostViewModel().Load(
+                    _viewModel.Plan?.Name ?? string.Empty,
+                    _viewModel.EntryCount,
+                    character?.SkillPoints ?? 0,
+                    character?.FreeSkillPoints ?? 0,
+                    stats.TotalSkillPoints,
+                    finishUtc);
+
+                var dialog = new Views.Dialogs.InjectorCostWindow { DataContext = viewModel };
+                await dialog.ShowDialog(owner);
+            }
+            catch
+            {
+                // A failing dialog must never take the plan editor down.
             }
         }
 

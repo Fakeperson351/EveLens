@@ -105,8 +105,10 @@ namespace EveLens.Common.ViewModels
                 if (_totalMissingSP <= 0)
                     return 0;
 
-                int spPerInjector = GetSpPerInjector(_characterTotalSP);
-                return (int)Math.Ceiling((double)_totalMissingSP / spPerInjector);
+                // The bracket is re-evaluated after each injector, so the batch can cross
+                // 5M / 50M / 80M half-way through. Dividing by a single bracket value
+                // under-counts exactly at those boundaries.
+                return SkillInjectors.Plan(InjectorKind.Large, _characterTotalSP, _totalMissingSP).TotalCount;
             }
         }
 

@@ -69,6 +69,8 @@ namespace EveLens.Common.Services
         private static Lazy<ActivityLogService> s_activityLog = new(() =>
             new ActivityLogService(ApplicationPaths.DataDirectory));
         private static Lazy<ICharacterDataCache> s_characterDataCache = new(() => new CharacterDataCacheService());
+        private static Lazy<InjectorPriceService> s_injectorPrices = new(() => new InjectorPriceService());
+        private static Lazy<OmegaTracker> s_omegaTracker = new(() => new OmegaTracker(ApplicationPaths.DataDirectory));
         private static Lazy<EndpointHealthTracker> s_healthTracker = new(() =>
         {
             var tracker = new EndpointHealthTracker(EventAggregator, Dispatcher);
@@ -177,6 +179,16 @@ namespace EveLens.Common.Services
         /// Gets the character data cache for persisting live ESI data to disk.
         /// </summary>
         public static ICharacterDataCache CharacterDataCache => s_characterDataCache.Value;
+
+        /// <summary>
+        /// Gets the cached injector prices (official ESI, one-hour lifetime).
+        /// </summary>
+        public static InjectorPriceService InjectorPrices => s_injectorPrices.Value;
+
+        /// <summary>
+        /// Gets the user-maintained Omega expiry tracker.
+        /// </summary>
+        public static OmegaTracker Omega => s_omegaTracker.Value;
 
         /// <summary>
         /// Gets the current privacy mask (which categories are hidden).
@@ -412,6 +424,8 @@ namespace EveLens.Common.Services
         internal static void SetScreenInfo(IScreenInfo svc) => s_screenInfo = new Lazy<IScreenInfo>(() => svc);
         internal static void SetActivityLog(ActivityLogService svc) => s_activityLog = new Lazy<ActivityLogService>(() => svc);
         internal static void SetCharacterDataCache(ICharacterDataCache svc) => s_characterDataCache = new Lazy<ICharacterDataCache>(() => svc);
+        internal static void SetInjectorPrices(InjectorPriceService svc) => s_injectorPrices = new Lazy<InjectorPriceService>(() => svc);
+        internal static void SetOmega(OmegaTracker tracker) => s_omegaTracker = new Lazy<OmegaTracker>(() => tracker);
         internal static void SetHealthTracker(EndpointHealthTracker tracker) => s_healthTracker = new Lazy<EndpointHealthTracker>(() => tracker);
 
         /// <summary>
@@ -558,6 +572,8 @@ namespace EveLens.Common.Services
             s_activityLog = new Lazy<ActivityLogService>(() =>
                 new ActivityLogService(ApplicationPaths.DataDirectory));
             s_characterDataCache = new Lazy<ICharacterDataCache>(() => new CharacterDataCacheService());
+            s_injectorPrices = new Lazy<InjectorPriceService>(() => new InjectorPriceService());
+            s_omegaTracker = new Lazy<OmegaTracker>(() => new OmegaTracker(ApplicationPaths.DataDirectory));
             s_healthTracker = new Lazy<EndpointHealthTracker>(() =>
                 new EndpointHealthTracker(EventAggregator, Dispatcher));
             s_healthNotifySub = new Lazy<HealthNotificationSubscriber>(() =>

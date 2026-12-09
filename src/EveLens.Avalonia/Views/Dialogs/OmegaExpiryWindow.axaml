@@ -1,0 +1,63 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="EveLens.Avalonia.Views.Dialogs.OmegaExpiryWindow"
+        Title="Omega"
+        Width="400" Height="240"
+        CanResize="False"
+        Background="{StaticResource EveBackgroundDarkBrush}"
+        WindowStartupLocation="CenterOwner">
+
+    <DockPanel>
+        <Border DockPanel.Dock="Bottom"
+                Padding="12,8"
+                Background="{StaticResource EveBackgroundMediumBrush}"
+                BorderBrush="{StaticResource EveBorderBrush}"
+                BorderThickness="0,1,0,0">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+                <Button x:Name="CancelButton" Click="OnCancelClick"
+                        Padding="14,5" CornerRadius="12"
+                        Background="{StaticResource EveBackgroundDarkestBrush}"
+                        Foreground="{StaticResource EveTextPrimaryBrush}"
+                        BorderBrush="{StaticResource EveBorderBrush}"
+                        BorderThickness="1" />
+                <Button x:Name="OkButton" Click="OnOkClick"
+                        Padding="14,5" CornerRadius="12"
+                        Background="{StaticResource EveAccentPrimaryBrush}"
+                        Foreground="{StaticResource EveBackgroundDarkestBrush}"
+                        BorderThickness="0" />
+            </StackPanel>
+        </Border>
+
+        <StackPanel Margin="16" Spacing="10">
+            <TextBlock x:Name="HeaderText"
+                       FontSize="{StaticResource EveFontSubheading}"
+                       Foreground="{StaticResource EveAccentPrimaryBrush}"
+                       TextWrapping="Wrap" />
+
+            <TextBlock x:Name="HintText"
+                       FontSize="{StaticResource EveFontSmall}"
+                       Foreground="{StaticResource EveTextSecondaryBrush}"
+                       TextWrapping="Wrap" />
+
+            <TextBox x:Name="DateBox" FontSize="{StaticResource EveFontBody}" />
+
+            <StackPanel Orientation="Horizontal" Spacing="6">
+                <Button x:Name="Plus30Button" Click="OnPlus30Click"
+                        Padding="10,4" CornerRadius="12"
+                        Background="{StaticResource EveBackgroundMediumBrush}"
+                        Foreground="{StaticResource EveTextPrimaryBrush}"
+                        BorderThickness="0" />
+                <Button x:Name="Plus90Button" Click="OnPlus90Click"
+                        Padding="10,4" CornerRadius="12"
+                        Background="{StaticResource EveBackgroundMediumBrush}"
+                        Foreground="{StaticResource EveTextPrimaryBrush}"
+                        BorderThickness="0" />
+                <Button x:Name="ClearButton" Click="OnClearClick"
+                        Padding="10,4" CornerRadius="12"
+                        Background="{StaticResource EveBackgroundMediumBrush}"
+                        Foreground="{StaticResource EveTextDisabledBrush}"
+                        BorderThickness="0" />
+            </StackPanel>
+        </StackPanel>
+    </DockPanel>
+</Window>

@@ -40,6 +40,7 @@
   <ItemGroup>
     <AvaloniaResource Include="Properties\EveLens.ico" />
     <AvaloniaResource Include="Assets\Fonts\codicon.ttf" />
+    <AvaloniaResource Include="Assets\SleeperIcons\**" />
     <AvaloniaResource Include="Properties\EveLens.png" />
   </ItemGroup>
 

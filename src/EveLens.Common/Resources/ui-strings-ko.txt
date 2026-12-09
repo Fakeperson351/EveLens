@@ -1,4 +1,4 @@
-﻿# Main Window
+# Main Window
 Menu.File = 파일
 Menu.Plans = 플랜
 Menu.Tools = 도구
@@ -346,6 +346,16 @@ PlanEditor.Of = /
 PlanEditor.Remaining = 남음
 PlanEditor.NextIn = 다음 완료까지
 PlanEditor.Injectors = 주입기
+PlanEditor.InjectorsCost.Title = 주입기 비용 계산
+PlanEditor.InjectorsCost.NoDeficit = 이 계획에는 주입기가 필요 없습니다.
+PlanEditor.InjectorsCost.SourceLive = 지타 4-4 매도 주문
+PlanEditor.InjectorsCost.SourceFallback = 기본 추정치 - ESI 연결 불가
+PlanEditor.InjectorsCost.SitesTitle = 파밍할 사이트
+PlanEditor.InjectorsCost.NoSites = 사이트 계획을 보려면 클래스를 하나 이상 선택하세요.
+PlanEditor.InjectorsCost.WavesTitle = 웨이브
+PlanEditor.InjectorsCost.LootTitle = 블루 루트
+PlanEditor.InjectorsCost.TotalsTitle = 합계
+PlanEditor.InjectorsCost.CapitalTitle = 캐피털 에스컬레이션
 PlanEditor.CopyToClipboard = 클립보드에 복사
 PlanEditor.SaveToFile = 파일로 저장...
 PlanEditor.FromClipboard = 클립보드에서 (EFT/XML/DNA)
@@ -927,3 +937,9 @@ MacInstall.Fix = 수리 후 다시 시작
 MacInstall.NotNow = 나중에
 MacInstall.HealFailed = 수리가 완료되지 않았습니다. EveLens를 종료한 뒤 Finder에서 EveLens.app을 '응용 프로그램' 폴더로 드래그하고 거기서 실행해 주세요.
 MacInstall.UpdateRefused = EveLens가 macOS의 읽기 전용 보안 사본(App Translocation)에서 실행 중이어서 업데이트를 설치할 수 없습니다. 시작 시 제공되는 수리 기능을 사용하거나, Finder에서 EveLens.app을 '응용 프로그램' 폴더로 드래그한 뒤 다시 시작하세요. 다운로드된 업데이트는 그 후 자동으로 설치됩니다.
+Omega.MenuItem = 오메가 만료 설정...
+Omega.SetTitle = 오메가 만료일
+Omega.SetHint = ESI는 구독 상태를 제공하지 않습니다. yyyy-MM-dd 형식으로 마지막 날짜를 입력하세요.
+Omega.Clear = 지우기
+Omega.DaysLeftFmt = Ω {0}일
+Omega.Expired = Ω 만료됨

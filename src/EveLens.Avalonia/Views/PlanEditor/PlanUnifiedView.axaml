@@ -49,9 +49,15 @@
                         Padding="6,2" CornerRadius="8"
                         FontSize="{DynamicResource EveFontBody}"
                         Click="OnOptimizedBadgeClick" />
-                <TextBlock x:Name="InjectorText" FontSize="{DynamicResource EveFontSmall}"
-                           Foreground="{StaticResource EveSuccessGreenBrush}"
-                           VerticalAlignment="Center" />
+                <!-- Injector summary is the entry point to the modal cost breakdown; the header
+                     itself stays one scannable line. -->
+                <Button x:Name="InjectorBadge" IsVisible="False"
+                        Background="Transparent" BorderThickness="0"
+                        Padding="6,2" CornerRadius="8"
+                        FontSize="{DynamicResource EveFontSmall}"
+                        Foreground="{StaticResource EveSuccessGreenBrush}"
+                        VerticalAlignment="Center"
+                        Click="OnInjectorBadgeClick" />
                 <TextBlock x:Name="TotalSpText" FontSize="{DynamicResource EveFontSmall}"
                            Foreground="{StaticResource EveTextSecondaryBrush}"
                            VerticalAlignment="Center" />

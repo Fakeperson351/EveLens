@@ -44,6 +44,13 @@
                                        Foreground="{StaticResource EveTextDisabledBrush}"
                                        VerticalAlignment="Center" />
                         </StackPanel>
+                        <!-- Omega days left: ESI has no subscription endpoint, so this counts
+                             down from a date the user records. -->
+                        <TextBlock x:Name="OmegaExpiryLabel"
+                                   FontSize="8.5"
+                                   HorizontalAlignment="Center"
+                                   IsVisible="False"
+                                   Foreground="{StaticResource EveSuccessGreenBrush}" />
                     </StackPanel>
                     <Button.Flyout>
                         <MenuFlyout Placement="BottomEdgeAlignedLeft">
@@ -51,6 +58,8 @@
                             <Separator />
                             <MenuItem x:Name="EmulateAlphaItem" Header="{loc:T Header.EmulateAlpha}" />
                             <MenuItem x:Name="EmulateOmegaItem" Header="{loc:T Header.EmulateOmega}" />
+                            <Separator />
+                            <MenuItem x:Name="SetOmegaExpiryItem" Header="{loc:T Omega.MenuItem}" />
                         </MenuFlyout>
                     </Button.Flyout>
                 </Button>

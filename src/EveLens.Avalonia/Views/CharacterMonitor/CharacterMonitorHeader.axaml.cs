@@ -44,6 +44,7 @@ namespace EveLens.Avalonia.Views.CharacterMonitor
             AutoDetectItem.Click += (_, _) => SetAccountOverride(0);
             EmulateAlphaItem.Click += (_, _) => SetAccountOverride(1);
             EmulateOmegaItem.Click += (_, _) => SetAccountOverride(2);
+            SetOmegaExpiryItem.Click += OnSetOmegaExpiryClick;
         }
 
         protected override async void OnDataContextChanged(EventArgs e)
@@ -146,6 +147,8 @@ namespace EveLens.Avalonia.Views.CharacterMonitor
                 AccountStatusLabel.Text = isOmega ? $"\u03A9 {Loc.Get("Eve.Omega")}" : $"\u03B1 {Loc.Get("Eve.Alpha")}";
                 AccountStatusLabel.Foreground = isOmega ? OmegaTextBrush : AlphaTextBrush;
 
+                UpdateOmegaExpiryLabel(oc.Character);
+
                 // Override mode label
                 int overrideIndex = (int)oc.Character.AccountStatusSettings;
                 OverrideModeLabel.Text = overrideIndex >= 0 && overrideIndex < OverrideLabels.Length
@@ -197,6 +200,65 @@ namespace EveLens.Avalonia.Views.CharacterMonitor
             catch (Exception ex)
             {
                 System.Diagnostics.Debug.WriteLine($"Error changing account status: {ex}");
+            }
+        }
+
+        /// <summary>
+        /// Shows how many days of Omega remain, when the user has recorded the expiry date.
+        /// The label is hidden for untracked characters rather than showing a fake value.
+        /// </summary>
+        private void UpdateOmegaExpiryLabel(Character character)
+        {
+            int? days = AppServices.Omega.DaysRemaining(character.Guid);
+            if (days is null)
+            {
+                OmegaExpiryLabel.IsVisible = false;
+                return;
+            }
+
+            OmegaExpiryLabel.IsVisible = true;
+            OmegaExpiryLabel.Text = days.Value >= 0
+                ? string.Format(CultureInfo.InvariantCulture, Loc.Get("Omega.DaysLeftFmt"), days.Value)
+                : Loc.Get("Omega.Expired");
+
+            OmegaExpiryLabel.Foreground = days.Value switch
+            {
+                > 7 => (IBrush)Application.Current!.FindResource("EveSuccessGreenBrush")!,
+                > 2 => (IBrush)Application.Current!.FindResource("EveWarningYellowBrush")!,
+                _ => (IBrush)Application.Current!.FindResource("EveErrorRedBrush")!,
+            };
+        }
+
+        /// <summary>
+        /// Opens the manual expiry editor. ESI exposes no subscription state, so this date can
+        /// only come from the player.
+        /// </summary>
+        private async void OnSetOmegaExpiryClick(object? sender, RoutedEventArgs e)
+        {
+            try
+            {
+                if (DataContext is not ObservableCharacter current)
+                    return;
+
+                Character character = current.Character;
+                DateTime? existing = AppServices.Omega.GetExpiry(character.Guid);
+
+                var dialog = new Views.Dialogs.OmegaExpiryWindow();
+                dialog.Configure(character.Name, existing);
+
+                if (TopLevel.GetTopLevel(this) is not Window owner)
+                    return;
+
+                await dialog.ShowDialog(owner);
+                if (!dialog.Accepted)
+                    return;
+
+                AppServices.Omega.SetExpiry(character.Guid, dialog.SelectedExpiry);
+                UpdateOmegaExpiryLabel(character);
+            }
+            catch (Exception ex)
+            {
+                System.Diagnostics.Debug.WriteLine($"Error setting Omega expiry: {ex}");
             }
         }
 
