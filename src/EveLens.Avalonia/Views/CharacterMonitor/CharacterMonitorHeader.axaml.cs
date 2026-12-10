@@ -93,7 +93,7 @@ namespace EveLens.Avalonia.Views.CharacterMonitor
         {
             base.OnAttachedToVisualTree(e);
             _characterChanges.Attach();
-            _privacySub ??= AppServices.EventAggregator?.Subscribe<PrivacyModeChangedEvent>(
+            _privacySub ??= AppServices.EventAggregator?.SubscribeOnUI<PrivacyModeChangedEvent>(
                 _ => global::Avalonia.Threading.Dispatcher.UIThread.Post(() =>
                 {
                     if (_characterChanges.Source is { } current) RefreshDisplay(current);

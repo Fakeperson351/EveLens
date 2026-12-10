@@ -65,8 +65,8 @@ namespace EveLens.Avalonia.Views.CharacterMonitor
         protected override void OnAttachedToVisualTree(VisualTreeAttachmentEventArgs e)
         {
             base.OnAttachedToVisualTree(e);
-            _dataUpdatedSub ??= AppServices.EventAggregator?.Subscribe<CharacterUpdatedEvent>(OnDataUpdated);
-            _fontScaleSub ??= AppServices.EventAggregator?.Subscribe<FontScaleChangedEvent>(
+            _dataUpdatedSub ??= AppServices.EventAggregator?.SubscribeOnUI<CharacterUpdatedEvent>(OnDataUpdated);
+            _fontScaleSub ??= AppServices.EventAggregator?.SubscribeOnUI<FontScaleChangedEvent>(
                 _ => global::Avalonia.Threading.Dispatcher.UIThread.Post(LoadData));
             LoadData();
         }

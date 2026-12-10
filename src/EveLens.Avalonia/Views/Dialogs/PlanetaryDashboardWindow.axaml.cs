@@ -37,7 +37,7 @@ namespace EveLens.Avalonia.Views.Dialogs
 
             // Market prices load asynchronously after the first request; without a repaint
             // the ISK/day column stays 0 until the window is reopened (Issue #66).
-            _pricesSub = AppServices.EventAggregator?.Subscribe<Common.Events.ItemPricesUpdatedEvent>(
+            _pricesSub = AppServices.EventAggregator?.SubscribeOnUI<Common.Events.ItemPricesUpdatedEvent>(
                 _ => global::Avalonia.Threading.Dispatcher.UIThread.Post(() =>
                 {
                     _vm.Refresh();

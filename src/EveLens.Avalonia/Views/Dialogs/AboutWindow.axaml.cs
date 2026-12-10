@@ -52,7 +52,7 @@ namespace EveLens.Avalonia.Views.Dialogs
             ShowTab("about");
             OkButton.Click += (_, _) => Close();
 
-            _fontScaleSub = AppServices.EventAggregator?.Subscribe<Common.Events.FontScaleChangedEvent>(
+            _fontScaleSub = AppServices.EventAggregator?.SubscribeOnUI<Common.Events.FontScaleChangedEvent>(
                 _ => global::Avalonia.Threading.Dispatcher.UIThread.Post(RebuildContent));
         }
 

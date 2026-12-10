@@ -68,7 +68,7 @@ namespace EveLens.Avalonia.Views.Dialogs
             // Keep the frozen header column-aligned while scrolling sideways (#93)
             ComparisonScroller.ScrollChanged += OnComparisonScrollChanged;
 
-            _fontScaleSub = AppServices.EventAggregator?.Subscribe<Common.Events.FontScaleChangedEvent>(
+            _fontScaleSub = AppServices.EventAggregator?.SubscribeOnUI<Common.Events.FontScaleChangedEvent>(
                 _ => global::Avalonia.Threading.Dispatcher.UIThread.Post(RefreshAll));
         }
 

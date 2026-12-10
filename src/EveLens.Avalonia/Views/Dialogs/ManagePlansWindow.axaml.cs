@@ -43,7 +43,7 @@ namespace EveLens.Avalonia.Views.Dialogs
             Title = $"Manage Plans \u2014 {character.Name}";
             RefreshGrid();
 
-            _fontScaleSub = AppServices.EventAggregator?.Subscribe<EveLens.Common.Events.FontScaleChangedEvent>(
+            _fontScaleSub = AppServices.EventAggregator?.SubscribeOnUI<EveLens.Common.Events.FontScaleChangedEvent>(
                 _ => global::Avalonia.Threading.Dispatcher.UIThread.Post(RefreshGrid));
         }
 

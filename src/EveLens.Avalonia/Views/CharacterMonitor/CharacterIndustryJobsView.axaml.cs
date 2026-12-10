@@ -43,7 +43,7 @@ namespace EveLens.Avalonia.Views.CharacterMonitor
         protected override void OnAttachedToVisualTree(VisualTreeAttachmentEventArgs e)
         {
             base.OnAttachedToVisualTree(e);
-            _dataUpdatedSub ??= AppServices.EventAggregator?.Subscribe<IndustryJobsUpdatedEvent>(OnDataUpdated);
+            _dataUpdatedSub ??= AppServices.EventAggregator?.SubscribeOnUI<IndustryJobsUpdatedEvent>(OnDataUpdated);
             LoadData();
         }
 

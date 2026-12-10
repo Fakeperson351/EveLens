@@ -47,7 +47,7 @@ namespace EveLens.Avalonia.Views.CharacterMonitor
         protected override void OnAttachedToVisualTree(VisualTreeAttachmentEventArgs e)
         {
             base.OnAttachedToVisualTree(e);
-            _clonesSub ??= AppServices.EventAggregator?.Subscribe<CharacterImplantSetCollectionChangedEvent>(OnClonesUpdated);
+            _clonesSub ??= AppServices.EventAggregator?.SubscribeOnUI<CharacterImplantSetCollectionChangedEvent>(OnClonesUpdated);
             LoadData();
         }
 

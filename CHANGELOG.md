@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Character data export for outside analysis (Tools > Export for analysis): a JSON snapshot of every character's skill levels, skill points, attributes, balance and location.
+
+### Fixed
+
+- ESI polling no longer stalls a few minutes after startup. Character monitor tabs read their data context while handling a background-thread fetch event, which threw on every fetch and eventually stopped all polling; view subscriptions now run on the UI thread through the documented `SubscribeOnUI` helper (it did not exist in code before, so 47 subscriptions in 30 views were migrated to it).
+
 ## [1.5.5] - 2026-11-26
 ### Changed
 

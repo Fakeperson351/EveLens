@@ -53,7 +53,7 @@ namespace EveLens.Avalonia.Views.Dialogs
             OkButton.Click += OnOkClick;
             CancelButton.Click += OnCancelClick;
 
-            _fontScaleSub = AppServices.EventAggregator?.Subscribe<Common.Events.FontScaleChangedEvent>(
+            _fontScaleSub = AppServices.EventAggregator?.SubscribeOnUI<Common.Events.FontScaleChangedEvent>(
                 _ => global::Avalonia.Threading.Dispatcher.UIThread.Post(RebuildUI));
         }
 

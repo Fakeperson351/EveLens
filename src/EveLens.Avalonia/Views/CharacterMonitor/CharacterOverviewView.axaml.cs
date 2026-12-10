@@ -109,22 +109,22 @@ namespace EveLens.Avalonia.Views.CharacterMonitor
         {
             base.OnAttachedToVisualTree(e);
 
-            _fetchCompletedSub ??= AppServices.EventAggregator?.Subscribe<MonitorFetchCompletedEvent>(
+            _fetchCompletedSub ??= AppServices.EventAggregator?.SubscribeOnUI<MonitorFetchCompletedEvent>(
                 evt => Dispatcher.UIThread.Post(() => OnFetchCompleted(evt)));
 
-            _secondTickSub ??= AppServices.EventAggregator?.Subscribe<SecondTickEvent>(
+            _secondTickSub ??= AppServices.EventAggregator?.SubscribeOnUI<SecondTickEvent>(
                 _ => Dispatcher.UIThread.Post(OnSecondTick));
 
-            _collectionChangedSub ??= AppServices.EventAggregator?.Subscribe<MonitoredCharacterCollectionChangedEvent>(
+            _collectionChangedSub ??= AppServices.EventAggregator?.SubscribeOnUI<MonitoredCharacterCollectionChangedEvent>(
                 _ => Dispatcher.UIThread.Post(OnCollectionChanged));
 
-            _privacyModeSub ??= AppServices.EventAggregator?.Subscribe<PrivacyModeChangedEvent>(
+            _privacyModeSub ??= AppServices.EventAggregator?.SubscribeOnUI<PrivacyModeChangedEvent>(
                 _ => Dispatcher.UIThread.Post(LoadData));
 
-            _settingsChangedSub ??= AppServices.EventAggregator?.Subscribe<Common.Events.SettingsChangedEvent>(
+            _settingsChangedSub ??= AppServices.EventAggregator?.SubscribeOnUI<Common.Events.SettingsChangedEvent>(
                 _ => Dispatcher.UIThread.Post(OnSettingsChangedReload));
 
-            _fontScaleSub ??= AppServices.EventAggregator?.Subscribe<Common.Events.FontScaleChangedEvent>(
+            _fontScaleSub ??= AppServices.EventAggregator?.SubscribeOnUI<Common.Events.FontScaleChangedEvent>(
                 _ => Dispatcher.UIThread.Post(LoadData));
 
             LoadData();

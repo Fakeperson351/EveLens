@@ -109,12 +109,12 @@ namespace EveLens.Avalonia.Views
             BuildCharacterStrip();
             WireMenuItems();
 
-            _tickSubscription = AppServices.EventAggregator?.Subscribe<SecondTickEvent>(
+            _tickSubscription = AppServices.EventAggregator?.SubscribeOnUI<SecondTickEvent>(
                 e => Dispatcher.UIThread.Post(() => OnSecondTick(e)));
 
-            _collectionChangedSub = AppServices.EventAggregator?.Subscribe<Common.Events.CharacterCollectionChangedEvent>(
+            _collectionChangedSub = AppServices.EventAggregator?.SubscribeOnUI<Common.Events.CharacterCollectionChangedEvent>(
                 _ => Dispatcher.UIThread.Post(OnCharacterCollectionChanged));
-            _monitoredChangedSub = AppServices.EventAggregator?.Subscribe<Common.Events.MonitoredCharacterCollectionChangedEvent>(
+            _monitoredChangedSub = AppServices.EventAggregator?.SubscribeOnUI<Common.Events.MonitoredCharacterCollectionChangedEvent>(
                 _ => Dispatcher.UIThread.Post(OnCharacterCollectionChanged));
 
             // Wire notification center
@@ -134,15 +134,15 @@ namespace EveLens.Avalonia.Views
             };
 
             // PI alert toasts
-            _piExpiringSub = AppServices.EventAggregator?.Subscribe<CharacterPlanetaryPinsExpiringEvent>(e =>
+            _piExpiringSub = AppServices.EventAggregator?.SubscribeOnUI<CharacterPlanetaryPinsExpiringEvent>(e =>
                 Dispatcher.UIThread.Post(() => ShowPiToast(e.Character?.Name ?? "Unknown",
                     $"{e.ExpiringPins.Count} extractor(s) expiring soon", NotificationType.Warning)));
-            _piCompletedSub = AppServices.EventAggregator?.Subscribe<CharacterPlanetaryPinsCompletedEvent>(e =>
+            _piCompletedSub = AppServices.EventAggregator?.SubscribeOnUI<CharacterPlanetaryPinsCompletedEvent>(e =>
                 Dispatcher.UIThread.Post(() => ShowPiToast(e.Character?.Name ?? "Unknown",
                     $"{e.CompletedPins.Count} extractor(s) now idle", NotificationType.Error)));
 
             // Native OS toast notifications (cross-platform)
-            _notificationSentSub = AppServices.EventAggregator?.Subscribe<NotificationSentEvent>(
+            _notificationSentSub = AppServices.EventAggregator?.SubscribeOnUI<NotificationSentEvent>(
                 e => OnNotificationSent(e));
 
             // Wire privacy mode flyout checkboxes
@@ -158,14 +158,14 @@ namespace EveLens.Avalonia.Views
                 SyncPrivacyCheckboxes();
                 UpdatePrivacyIcon();
             };
-            _privacyModeSub = AppServices.EventAggregator?.Subscribe<Common.Events.PrivacyModeChangedEvent>(
+            _privacyModeSub = AppServices.EventAggregator?.SubscribeOnUI<Common.Events.PrivacyModeChangedEvent>(
                 _ => Dispatcher.UIThread.Post(RebuildCharacterStrip));
 
             // Rebuild strip when groups change (Manage Groups dialog)
-            AppServices.EventAggregator?.Subscribe<Common.Events.SettingsChangedEvent>(
+            AppServices.EventAggregator?.SubscribeOnUI<Common.Events.SettingsChangedEvent>(
                 _ => Dispatcher.UIThread.Post(RebuildCharacterStrip));
 
-            _fontScaleSub = AppServices.EventAggregator?.Subscribe<Common.Events.FontScaleChangedEvent>(
+            _fontScaleSub = AppServices.EventAggregator?.SubscribeOnUI<Common.Events.FontScaleChangedEvent>(
                 _ => Dispatcher.UIThread.Post(RebuildCharacterStrip));
 
             // Clean up backup files from previous auto-update

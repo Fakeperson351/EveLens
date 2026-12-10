@@ -39,7 +39,7 @@ namespace EveLens.Avalonia.Views.CharacterMonitor
         protected override void OnAttachedToVisualTree(VisualTreeAttachmentEventArgs e)
         {
             base.OnAttachedToVisualTree(e);
-            _dataUpdatedSub ??= AppServices.EventAggregator?.Subscribe<CharacterFactionalWarfareStatsUpdatedEvent>(OnDataUpdated);
+            _dataUpdatedSub ??= AppServices.EventAggregator?.SubscribeOnUI<CharacterFactionalWarfareStatsUpdatedEvent>(OnDataUpdated);
             LoadData();
         }
 

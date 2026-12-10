@@ -63,8 +63,8 @@ namespace EveLens.Avalonia.Views.CharacterMonitor
         protected override void OnAttachedToVisualTree(VisualTreeAttachmentEventArgs e)
         {
             base.OnAttachedToVisualTree(e);
-            _dataUpdatedSub ??= AppServices.EventAggregator?.Subscribe<CharacterEVEMailMessagesUpdatedEvent>(OnDataUpdated);
-            _bodyDownloadedSub ??= AppServices.EventAggregator?.Subscribe<CharacterEVEMailBodyDownloadedEvent>(OnBodyDownloaded);
+            _dataUpdatedSub ??= AppServices.EventAggregator?.SubscribeOnUI<CharacterEVEMailMessagesUpdatedEvent>(OnDataUpdated);
+            _bodyDownloadedSub ??= AppServices.EventAggregator?.SubscribeOnUI<CharacterEVEMailBodyDownloadedEvent>(OnBodyDownloaded);
             LoadData();
         }
 

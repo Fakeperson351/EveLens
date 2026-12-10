@@ -44,7 +44,7 @@ namespace EveLens.Avalonia.Views.CharacterMonitor
         protected override void OnAttachedToVisualTree(VisualTreeAttachmentEventArgs e)
         {
             base.OnAttachedToVisualTree(e);
-            _dataUpdatedSub ??= AppServices.EventAggregator?.Subscribe<CharacterWalletTransactionsUpdatedEvent>(OnDataUpdated);
+            _dataUpdatedSub ??= AppServices.EventAggregator?.SubscribeOnUI<CharacterWalletTransactionsUpdatedEvent>(OnDataUpdated);
             LoadData();
         }
 

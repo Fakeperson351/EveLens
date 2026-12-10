@@ -50,7 +50,7 @@ namespace EveLens.Avalonia.Views.CharacterMonitor
         protected override void OnAttachedToVisualTree(VisualTreeAttachmentEventArgs e)
         {
             base.OnAttachedToVisualTree(e);
-            _dataUpdatedSub ??= AppServices.EventAggregator?.Subscribe<CharacterUpdatedEvent>(OnDataUpdated);
+            _dataUpdatedSub ??= AppServices.EventAggregator?.SubscribeOnUI<CharacterUpdatedEvent>(OnDataUpdated);
             TimelineScroller.PointerPressed += OnScrollerPointerPressed;
             TimelineScroller.PointerMoved += OnScrollerPointerMoved;
             TimelineScroller.PointerReleased += OnScrollerPointerReleased;

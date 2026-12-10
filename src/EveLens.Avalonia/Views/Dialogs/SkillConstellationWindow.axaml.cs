@@ -62,7 +62,7 @@ namespace EveLens.Avalonia.Views.Dialogs
             BuildConstellationData();
             WireEvents();
 
-            _fontScaleSub = AppServices.EventAggregator?.Subscribe<EveLens.Common.Events.FontScaleChangedEvent>(
+            _fontScaleSub = AppServices.EventAggregator?.SubscribeOnUI<EveLens.Common.Events.FontScaleChangedEvent>(
                 _ => global::Avalonia.Threading.Dispatcher.UIThread.Post(RebuildUI));
         }
 

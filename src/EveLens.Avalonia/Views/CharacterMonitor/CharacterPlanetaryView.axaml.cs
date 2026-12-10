@@ -59,9 +59,9 @@ namespace EveLens.Avalonia.Views.CharacterMonitor
             // layout-updated fires when the pins/routes for a colony actually load; pins-completed
             // fires the moment an extractor transitions to idle. Repaint on all three so the health
             // indicators stay live instead of only reflecting the first load. (Issue #66)
-            _dataUpdatedSub ??= AppServices.EventAggregator?.Subscribe<CharacterPlanetaryColoniesUpdatedEvent>(OnDataUpdated);
-            _layoutUpdatedSub ??= AppServices.EventAggregator?.Subscribe<CharacterPlanetaryLayoutUpdatedEvent>(OnLayoutUpdated);
-            _pinsCompletedSub ??= AppServices.EventAggregator?.Subscribe<CharacterPlanetaryPinsCompletedEvent>(OnPinsCompleted);
+            _dataUpdatedSub ??= AppServices.EventAggregator?.SubscribeOnUI<CharacterPlanetaryColoniesUpdatedEvent>(OnDataUpdated);
+            _layoutUpdatedSub ??= AppServices.EventAggregator?.SubscribeOnUI<CharacterPlanetaryLayoutUpdatedEvent>(OnLayoutUpdated);
+            _pinsCompletedSub ??= AppServices.EventAggregator?.SubscribeOnUI<CharacterPlanetaryPinsCompletedEvent>(OnPinsCompleted);
             LoadData();
         }
 

@@ -122,19 +122,15 @@ namespace EveLens.Avalonia.Views.CharacterMonitor
             base.OnAttachedToVisualTree(e);
             // Re-sync tabs when ESI fetches complete — scopes may not be available
             // at initial load if the token hasn't refreshed yet.
-            _fetchCompletedSub ??= AppServices.EventAggregator?.Subscribe<MonitorFetchCompletedEvent>(evt =>
+            _fetchCompletedSub ??= AppServices.EventAggregator?.SubscribeOnUI<MonitorFetchCompletedEvent>(evt =>
             {
-                // The event is raised from the ESI scheduler's background thread, and reading
-                // DataContext is a UI-thread-only operation: touching it here threw
-                // InvalidOperationException on every single fetch and wedged polling.
-                global::Avalonia.Threading.Dispatcher.UIThread.Post(() =>
+                // Raised from the ESI scheduler's background thread; SubscribeOnUI marshals it,
+                // so DataContext may be read safely here.
+                if (DataContext is ObservableCharacter oc && evt.CharacterId == oc.CharacterID)
                 {
-                    if (DataContext is ObservableCharacter oc && evt.CharacterId == oc.CharacterID)
-                    {
-                        _esiReady = true;
-                        SyncTabVisibility();
-                    }
-                });
+                    _esiReady = true;
+                    SyncTabVisibility();
+                }
             });
             SyncTabVisibility();
         }

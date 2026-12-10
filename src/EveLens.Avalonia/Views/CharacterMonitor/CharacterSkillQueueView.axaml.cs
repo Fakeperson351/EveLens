@@ -35,7 +35,7 @@ namespace EveLens.Avalonia.Views.CharacterMonitor
             base.OnAttachedToVisualTree(e);
 
             // Subscribe to skill queue updates so we refresh when the scheduler fetches new data
-            _queueUpdatedSub ??= AppServices.EventAggregator?.Subscribe<CharacterSkillQueueUpdatedEvent>(OnSkillQueueUpdated);
+            _queueUpdatedSub ??= AppServices.EventAggregator?.SubscribeOnUI<CharacterSkillQueueUpdatedEvent>(OnSkillQueueUpdated);
 
             LoadData();
         }
