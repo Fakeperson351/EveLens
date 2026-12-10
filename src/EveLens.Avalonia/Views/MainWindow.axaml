@@ -38,6 +38,8 @@
                 <MenuItem x:Name="GlobalPlanMenuItem" Header="_Doctrine Designer" InputGesture="Ctrl+G" />
                 <MenuItem x:Name="SkillConstellationMenuItem" Header="Skill _Visualization" />
                 <Separator />
+                <MenuItem x:Name="ExportCharacterDataMenuItem" Header="_Export for analysis" />
+                <Separator />
                 <MenuItem x:Name="ClearCacheMenuItem" Header="C_lear Cache" />
             </MenuItem>
             <MenuItem x:Name="HelpMenu" Header="_Help">

@@ -743,6 +743,7 @@ namespace EveLens.Avalonia.Views
             PlanetaryDashMenuItem.Click += OnPlanetaryDashClick;
             GlobalPlanMenuItem.Click += OnGlobalPlanClick;
             SkillConstellationMenuItem.Click += OnSkillConstellationClick;
+            ExportCharacterDataMenuItem.Click += OnExportCharacterDataClick;
             ClearCacheMenuItem.Click += OnClearCacheClick;
 
             // Help menu
@@ -2310,6 +2311,89 @@ namespace EveLens.Avalonia.Views
             {
                 AppServices.TraceService?.Trace($"ShowUpdateFailure error: {ex}");
             }
+        }
+
+        /// <summary>
+        /// Writes a machine-readable snapshot of every loaded character (skill levels, skill
+        /// points, attributes, balance, location) so an outside tool can analyse the fleet
+        /// without being granted ESI access.
+        /// </summary>
+        private async void OnExportCharacterDataClick(object? sender, RoutedEventArgs e)
+        {
+            try
+            {
+                var characters = AppServices.Characters?.OfType<Character>().ToList()
+                                 ?? new System.Collections.Generic.List<Character>();
+
+                if (characters.Count == 0)
+                {
+                    await ShowExportResultAsync(false,
+                        "No characters are loaded yet \u2014 add a character first.");
+                    return;
+                }
+
+                string path = CharacterExportService.Write(
+                    characters,
+                    AppServices.ApplicationPaths.DataDirectory,
+                    AppServices.VersionString);
+
+                await ShowExportResultAsync(true, path);
+            }
+            catch (Exception ex)
+            {
+                await ShowExportResultAsync(false, ex.Message);
+            }
+        }
+
+        /// <summary>
+        /// Minimal result window: the path is shown in a read-only box so it can be copied.
+        /// </summary>
+        private async System.Threading.Tasks.Task ShowExportResultAsync(bool success, string text)
+        {
+            var window = new Window
+            {
+                Title = success ? "Export complete" : "Export failed",
+                Width = 640,
+                Height = 180,
+                CanResize = false,
+                WindowStartupLocation = WindowStartupLocation.CenterOwner,
+                Background = new SolidColorBrush(Color.Parse("#1A1A2E")),
+            };
+
+            var pathBox = new TextBox
+            {
+                Text = text,
+                IsReadOnly = true,
+                Margin = new Thickness(0, 10, 0, 10),
+                TextWrapping = TextWrapping.Wrap,
+            };
+
+            var okButton = new Button
+            {
+                Content = "OK",
+                HorizontalAlignment = HorizontalAlignment.Right,
+                Padding = new Thickness(18, 5, 18, 5),
+            };
+            okButton.Click += (_, _) => window.Close();
+
+            window.Content = new StackPanel
+            {
+                Margin = new Thickness(16),
+                Children =
+                {
+                    new TextBlock
+                    {
+                        Text = success
+                            ? "Character snapshot written to:"
+                            : "Could not write the snapshot:",
+                        FontWeight = FontWeight.SemiBold,
+                    },
+                    pathBox,
+                    okButton,
+                },
+            };
+
+            await window.ShowDialog(this);
         }
 
         private void OnUserGuideClick(object? sender, RoutedEventArgs e)

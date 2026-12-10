@@ -124,15 +124,17 @@ namespace EveLens.Avalonia.Views.CharacterMonitor
             // at initial load if the token hasn't refreshed yet.
             _fetchCompletedSub ??= AppServices.EventAggregator?.Subscribe<MonitorFetchCompletedEvent>(evt =>
             {
-                var oc = DataContext as ObservableCharacter;
-                if (oc != null && evt.CharacterId == oc.CharacterID)
+                // The event is raised from the ESI scheduler's background thread, and reading
+                // DataContext is a UI-thread-only operation: touching it here threw
+                // InvalidOperationException on every single fetch and wedged polling.
+                global::Avalonia.Threading.Dispatcher.UIThread.Post(() =>
                 {
-                    global::Avalonia.Threading.Dispatcher.UIThread.Post(() =>
+                    if (DataContext is ObservableCharacter oc && evt.CharacterId == oc.CharacterID)
                     {
                         _esiReady = true;
                         SyncTabVisibility();
-                    });
-                }
+                    }
+                });
             });
             SyncTabVisibility();
         }
