@@ -1,0 +1,971 @@
+# Главное окно
+Menu.File = Файл
+Menu.Plans = Планы
+Menu.Tools = Инструменты
+Menu.Help = Справка
+Menu.File.AddCharacter = Добавить персонажа
+Menu.File.Settings = Настройки
+Menu.File.Exit = Выход
+Menu.Plans.NewPlan = Новый план
+Menu.Plans.ManagePlans = Управление планами
+Menu.Plans.ImportPlan = Импорт плана из файла
+Menu.Plans.CreateFromQueue = Создать план из очереди
+Menu.Tools.CharComparison = Сравнение персонажей
+Menu.Tools.SkillFarm = Скилл-ферма
+Menu.Tools.DoctrineDesigner = Конструктор доктрин
+Menu.Tools.SkillVisualization = Визуализация навыков
+Menu.Tools.ClearCache = Очистить кэш
+Menu.Help.About = О EveLens
+Menu.Help.KnownProblems = Известные проблемы
+Menu.Help.CheckUpdates = Проверить обновления
+Menu.Help.UserGuide = Руководство пользователя
+Menu.Help.ReportIssue = Сообщить о проблеме
+Menu.Help.Shortcuts = Горячие клавиши
+Menu.Help.WhatsNew = Что нового
+Menu.File.CreateBlank = Создать пустого персонажа
+Menu.File.ManageChars = Управление персонажами
+Menu.File.RestoreSettings = Восстановить настройки
+Menu.File.SaveSettings = Сохранить настройки
+Menu.File.ResetSettings = Сбросить настройки
+
+# Вкладки
+Tab.Skills = Навыки
+Tab.Queue = Очередь
+Tab.Clones = Клоны
+Tab.Employment = Занятость
+Tab.Assets = Имущество
+Tab.MarketOrders = Рыночные ордера
+Tab.Contracts = Контракты
+Tab.IndustryJobs = Промышленные задания
+Tab.Wallet = Кошелёк
+Tab.Mail = Почта
+Tab.Notifications = Уведомления
+Tab.KillLog = Журнал убийств
+Tab.Planetary = Планеты
+Tab.Research = Исследования
+
+# Общие действия
+Action.CollapseAll = Свернуть всё
+Action.ExpandAll = Развернуть всё
+Action.TrainedOnly = Только изученные
+Action.ExportCsv = Экспорт в CSV
+Action.AllSkills = Все навыки
+Action.Search = Поиск...
+Action.Save = Сохранить
+Action.Cancel = Отмена
+Action.Close = Закрыть
+Action.Apply = Применить
+Action.Create = Создать
+Action.Delete = Удалить
+Action.Refresh = Обновить
+Action.AddCharacter = + Добавить персонажа
+Action.AddSkill = + Добавить навык
+
+# Игровые термины EVE
+Eve.SkillPoints = Очки навыков
+Eve.SP = SP
+Eve.SPPerHour = SP/час
+Eve.ISK = ISK
+Eve.Omega = Омега
+Eve.Alpha = Альфа
+Eve.Intelligence = Интеллект
+Eve.Memory = Память
+Eve.Perception = Восприятие
+Eve.Willpower = Воля
+Eve.Charisma = Харизма
+Eve.Rank = Ранг
+Eve.Level = Уровень
+Eve.Training = Изучается
+Eve.Queued = В очереди
+Eve.Completed = Завершено
+Eve.AlreadyTrained = Уже изучено
+
+# Редактор планов
+Plan.Skill = НАВЫК
+Plan.Time = ВРЕМЯ
+Plan.Primary = ОСН
+Plan.Secondary = ДОП
+Plan.GroupByAttr = Группировать по атрибуту
+Plan.GroupedByAttr = Сгруппировано по атрибуту ✓
+Plan.GroupByPriority = Группировать по приоритету
+Plan.GroupedByPriority = Сгруппировано по приоритету ✓
+Plan.PriorityHeader = ПРИОР
+Plan.QueueReordered = Очередь переупорядочена
+Plan.DragToReorder = Тяни для сортировки · Двойной клик — подробности
+Plan.DragCancelled = Перетаскивание отменено
+
+# Скилл-ферма
+SkillFarm.Title = Скилл-ферма
+SkillFarm.AddAll = + Добавить всех подходящих
+SkillFarm.Character = Персонаж
+SkillFarm.Injectors = Инжекторы
+SkillFarm.ExtractorCost = Стоимость экстракторов
+SkillFarm.Revenue = Выручка
+SkillFarm.NetProfit = Чистая прибыль
+SkillFarm.Status = Статус
+
+# Конструктор доктрин
+Doctrine.Title = Конструктор доктрин
+Doctrine.Doctrines = Доктрины
+Doctrine.NewDoctrine = + Новая доктрина
+Doctrine.ImportFromPlan = Импорт из плана
+Doctrine.ImportFromFile = Импорт из файла
+Doctrine.ImportFromClipboard = Импорт из буфера обмена
+Doctrine.ClipboardEmpty = Буфер обмена пуст
+Doctrine.ClipboardNotSkills = В буфере не похоже на список навыков (по строке «Название навыка V»)
+Doctrine.NamePlaceholder = Название доктрины (например, Cerberus Fleet)...
+Doctrine.ImportFailed = Импорт не удался — в файле не распознано ни одного навыка
+Doctrine.Groups = ГРУППЫ
+Doctrine.Characters = ПЕРСОНАЖИ
+Doctrine.RemoveCharacter = Убрать из доктрины
+Doctrine.CreatePlan = Создать план
+Doctrine.PlanCreated = План создан!
+Doctrine.CreatePlansForAll = Создать планы для всех
+Doctrine.NoDoctrines = Доктрин пока нет.\nНажми «+ Новая доктрина», чтобы создать,\nили «Импорт из плана», чтобы взять готовый план.
+Doctrine.SelectDoctrine = Выбери доктрину слева, чтобы увидеть сравнение навыков.
+Doctrine.NoCharacters = Персонажи не назначены.\nНажми «+ Добавить персонажа», чтобы добавить их в доктрину.
+Doctrine.AllTrained = Все обучены!
+
+# Настройки — окно
+Settings.Title = Настройки
+Settings.WindowTitle = Настройки EveLens
+Settings.SearchWatermark = Поиск настроек...
+
+# Настройки — боковая панель
+Settings.Appearance = Внешний вид
+Settings.AppearanceSub = Тема, цвета, совместимость
+Settings.Window = Окно
+Settings.WindowSub = Значок в трее, поведение при закрытии
+Settings.Notifications = Уведомления
+Settings.NotificationsSub = Оповещения, почта, календарь
+Settings.Data = Данные
+Settings.DataSub = Обновления, рыночные цены
+Settings.Network = Сеть
+Settings.NetworkSub = Прокси, учётные данные SSO
+Settings.ESI = ESI
+Settings.ESISub = Права API, разрешения
+
+# Настройки — раздел «Внешний вид»
+Settings.AppearanceDesc = Настрой внешний вид EveLens.
+Settings.Theme = Тема
+Settings.ThemeDesc = Выбери визуальную тему приложения.
+Settings.RestartRequired = Для применения нужен перезапуск
+Settings.RestartNow = Перезапустить сейчас
+Settings.FontSize = Размер шрифта
+Settings.FontSizeDesc = Масштаб всего текста в приложении (80%–150%).
+Settings.Language = Язык
+Settings.LanguageDesc = Игровые термины берутся из официального перевода CCP.
+Settings.LanguageNote = Игровые термины берутся из официального перевода CCP. Перевод сообщества — помоги сделать лучше!
+Settings.GameNames = Игровые названия
+Settings.GameNamesDesc = Показывать названия кораблей, предметов и навыков переведёнными или по-английски.
+Settings.GameNamesAuto = Авто (по умолчанию для сообщества)
+Settings.GameNamesLocalized = Переведённые
+Settings.GameNamesEnglish = Английские
+Settings.SafeForWork = Режим «не для всех»
+Settings.SafeForWorkDesc = Скрывать портреты персонажей и опознавательные цвета.
+Settings.CustomBrowser = Браузер
+Settings.CustomBrowserDesc = Выбери браузер для открытия ссылок. По умолчанию — системный.
+Settings.DefaultBrowser = Системный
+Settings.OpenDataDir = Открыть папку данных
+
+# Настройки — раздел «Окно»
+Settings.WindowBehavior = Поведение окна
+Settings.WindowBehaviorDesc = Настрой поведение главного окна и значка в трее.
+Settings.MinimizeToTray = Сворачивать в трей
+Settings.MinimizeToTrayDesc = Если включено, закрытие окна сворачивает EveLens в системный трей вместо выхода. Клик по значку восстанавливает окно.
+Settings.RunAtStartup = Запускать при входе
+Settings.RunAtStartupDesc = Тихо запускать EveLens в трее при входе в систему.
+Settings.TrayTooltipDisplay = Подсказка в трее
+Settings.TrayTooltipDesc = Что показывать при наведении на значок в трее.
+Settings.TrayCountAndNext = Число обучаемых + ближайшее завершение
+Settings.TrayCountOnly = Только число обучаемых
+Settings.TrayNextOnly = Только ближайшее завершение
+
+# Настройки — раздел «Уведомления»
+Settings.NotificationsDesc = Настрой оповещения об обучении и событиях.
+Settings.OsNotifications = Системные уведомления
+Settings.OsNotificationsDesc = Показывать всплывающие уведомления Windows о завершении навыков и оповещениях.
+Settings.PlaySound = Звук
+Settings.PlaySoundDesc = Проигрывать звук при завершении обучения навыка.
+Settings.EmailAlerts = Оповещения на почту
+Settings.EmailAlertsDesc = Отправлять письмо при завершении обучения навыка.
+Settings.Provider = Провайдер
+Settings.SmtpServer = SMTP-сервер
+Settings.Port = Порт
+Settings.SslTls = SSL/TLS
+Settings.SslTlsDesc = Требовать шифрованное соединение.
+Settings.Authentication = Аутентификация
+Settings.AuthenticationDesc = Сервер требует логин и пароль.
+Settings.Username = Логин
+Settings.Password = Пароль
+Settings.From = От
+Settings.To = Кому
+Settings.ShortFormat = Короткий формат
+Settings.ShortFormatDesc = Использовать компактный формат письма.
+Settings.ExternalCalendar = Внешний календарь
+Settings.ExternalCalendarDesc = Синхронизировать расписание обучения с внешним календарём.
+Settings.GoogleCalendar = Google Календарь
+Settings.MicrosoftOutlook = Microsoft Outlook
+Settings.CalendarName = Название календаря
+Settings.Reminder = Напоминание
+Settings.UseDefaultCalendar = Использовать календарь по умолчанию
+Settings.CalendarPath = Путь к календарю
+Settings.EnableReminders = Включить напоминания
+Settings.IntervalMin = Интервал (мин)
+Settings.AltRemindingTimes = Использовать альтернативное время напоминаний
+Settings.Early = Раньше
+Settings.Late = Позже
+Settings.LastQueuedOnly = Экспортировать только последний навык из очереди
+
+# Настройки — раздел «Данные»
+Settings.DataUpdates = Данные и обновления
+Settings.DataUpdatesDesc = Управление автообновлением и источниками рыночных цен.
+Settings.CheckForUpdates = Проверять обновления
+Settings.CheckForUpdatesDesc = Автоматически проверять новые версии EveLens при запуске.
+Settings.AutoInstall = Устанавливать обновления автоматически
+Settings.AutoInstallDesc = Скачанные обновления ставятся тихо при закрытии EveLens. Если выключено — придёт уведомление, и обновление ставится вручную.
+Settings.ClockSync = Синхронизация часов
+Settings.ClockSyncDesc = Проверять синхронизацию системных часов при запуске.
+Settings.MarketPriceProvider = Источник рыночных цен
+Settings.MarketPriceProviderDesc = Откуда брать рыночные цены.
+
+# Настройки — раздел «Сеть»
+Settings.NetworkDesc = Настрой прокси и учётные данные SSO.
+Settings.HttpProxy = HTTP-прокси
+Settings.HttpProxyDesc = Направлять трафик через свой прокси-сервер.
+Settings.Host = Хост
+Settings.SsoCredentials = Учётные данные SSO
+Settings.SsoCredentialsDesc = Переопределить встроенные учётные данные клиента SSO EveLens.
+Settings.ClientId = Client ID
+Settings.ClientSecret = Client Secret
+Settings.UseDefault = Использовать по умолчанию
+
+# Настройки — раздел «ESI»
+Settings.EsiScopes = Права ESI
+Settings.EsiScopesDesc = Какие права API запрашивает EveLens при авторизации.
+Settings.ScopePreset = Набор прав
+Settings.ScopePresetDesc = Выбери готовый набор разрешений API.
+Settings.CustomizeScopes = Настроить права...
+Settings.EsiChangesNote = Изменения вступят в силу при следующей авторизации персонажа.
+Settings.CharacterScopes = Права персонажа
+Settings.NoCharsAuthenticated = Персонажи ещё не авторизованы.
+Settings.EsiReauthNote = Персонажей, не подходящих под выбранный набор, можно авторизовать заново, чтобы обновить их права.
+Settings.Reauthenticate = Авторизовать заново
+Settings.Restart = Перезапуск
+Settings.RestartEveLens = Перезапустить EveLens
+Settings.RestartMessage = EveLens перезапустится, чтобы применить новую тему.\nСохрани незавершённую работу (например, редактируемые планы навыков).
+
+# Состояния / пустые экраны
+Status.Paused = Пауза
+Status.Training = Обучение
+Status.Online = В сети
+Status.SkillsInQueue = Навыков в очереди
+Status.Trained = Изучено
+Status.Of = из
+Status.Skills = навыков
+Status.TotalSP = Всего SP
+Status.Remaining = осталось
+
+# Заголовок персонажа
+Header.Corporation = Корпорация
+Header.Alliance = Альянс
+Header.LocatedIn = Находится в
+Header.DockedAt = Пристыкован в
+Header.InSpace = В космосе
+Header.Skills = Навыки
+Header.SP = SP
+Header.FreeSP = Свободные SP
+Header.TotalSP = Всего SP
+Header.Remaps = Ремапы
+Header.AutoDetect = Автоопределение
+Header.AlphaOverride = Принудительно Альфа
+Header.OmegaOverride = Принудительно Омега
+
+# ESI
+ESI.NextRefresh = Следующее обновление через
+ESI.Fetching = загрузка...
+ESI.Idle = ESI: ожидание
+ESI.Refreshing = ESI: обновление...
+ESI.LastRefresh = Последнее обновление
+
+# Заставка
+Splash.Tagline = Character Intelligence for EVE Online
+Splash.LoadingGameData = Загрузка игровых данных...
+
+# Панель фильтра уровней навыков
+Skills.AllSkills = Все навыки
+Skills.AllTrained = Все изученные
+Skills.LevelV = Уровень V
+Skills.LevelIV = Уровень IV
+Skills.LevelIII = Уровень III
+Skills.LevelII = Уровень II
+Skills.LevelI = Уровень I
+Skills.Injected = Внедрено
+Skills.Untrained = Не изучено
+
+# Заголовки персонажа
+Header.SecurityStatus = Уровень безопасности
+Header.ActiveShip = Активный корабль
+Header.Unknown = Неизвестно
+Header.KnownSkills = Известные навыки
+Header.BonusRemaps = Бонусные ремапы
+
+# Недостающие вкладки монитора
+Tab.Standings = Отношения
+Tab.Contacts = Контакты
+Tab.Medals = Медали
+Tab.LP = LP
+Tab.Transactions = Транзакции
+
+# Окно редактора планов
+PlanEditor.Title = Редактор планов
+PlanEditor.PlanTab = План
+PlanEditor.SkillsTab = Навыки
+PlanEditor.ShipsTab = Корабли
+PlanEditor.ItemsTab = Предметы
+PlanEditor.BlueprintsTab = Чертежи
+PlanEditor.SearchSkills = Поиск навыков...
+PlanEditor.ClearPlan = Очистить план
+PlanEditor.ImportFit = Импорт фита
+PlanEditor.Export = Экспорт
+PlanEditor.AddSkills = + Добавить навыки
+PlanEditor.CopyPlan = Копировать план навыков
+PlanEditor.Done = Готово
+PlanEditor.SkillsToTrain = навыков к изучению
+PlanEditor.SkillsRemaining = навыков осталось
+PlanEditor.OptimizePlan = Оптимизировать план
+PlanEditor.Remap = Ремап
+PlanEditor.AvailableNow = Доступно сейчас
+PlanEditor.Bonus = бонус
+PlanEditor.TrainingTime = Время обучения
+PlanEditor.Unique = уникальных
+PlanEditor.Finishes = Завершится
+PlanEditor.Books = книг
+PlanEditor.Skills = навыков
+PlanEditor.Of = из
+PlanEditor.Remaining = осталось
+PlanEditor.NextIn = Следующий через
+PlanEditor.Injectors = инжекторов
+PlanEditor.CopyToClipboard = Копировать в буфер обмена
+PlanEditor.SaveToFile = Сохранить в файл...
+PlanEditor.FromClipboard = Из буфера обмена (EFT/XML/DNA)
+PlanEditor.FromFile = Из файла...
+PlanEditor.PlanTo = План до
+PlanEditor.Back = Назад
+
+# Браузер навыков
+PlanEditor.AllAttributes = Все атрибуты
+PlanEditor.AllSkills = Все навыки
+PlanEditor.Trained = Изучено
+PlanEditor.HavePrereqs = Есть пререквизиты
+PlanEditor.HideMaxed = Скрыть максимальные
+PlanEditor.HideMaxedTip = Скрыть навыки, уже изученные до уровня V
+PlanEditor.Untrained = Не изучено
+PlanEditor.Collapse = Свернуть
+PlanEditor.Expand = Развернуть
+PlanEditor.NotTrained = Не изучено
+PlanEditor.Rank = Ранг:
+PlanEditor.Primary = Основной:
+PlanEditor.Secondary = Дополнительный:
+PlanEditor.TrainingTimeLabel = Время обучения:
+PlanEditor.Prerequisites = Пререквизиты:
+
+# Браузер кораблей
+ShipBrowser.SearchShips = Поиск кораблей...
+ShipBrowser.CanFlyOnly = Только доступные
+ShipBrowser.RequiredSkills = Требуемые навыки:
+ShipBrowser.Properties = Свойства:
+ShipBrowser.PlanToFly = Спланировать полёт
+ShipBrowser.Race = Раса:
+ShipBrowser.Amarr = Аммар
+ShipBrowser.Caldari = Калдари
+ShipBrowser.Gallente = Галленте
+ShipBrowser.Minmatar = Минматар
+
+# Браузер предметов
+ItemBrowser.SearchItems = Поиск предметов...
+ItemBrowser.CanUseOnly = Только используемые
+ItemBrowser.CollapseAll = Свернуть всё
+ItemBrowser.Slot = Слот:
+ItemBrowser.RequiredSkills = Требуемые навыки:
+ItemBrowser.Properties = Свойства:
+ItemBrowser.PlanToUse = Спланировать использование
+
+# Браузер чертежей
+BlueprintBrowser.SearchBlueprints = Поиск чертежей...
+BlueprintBrowser.CanBuildOnly = Только доступные для производства
+BlueprintBrowser.Produces = Производит:
+BlueprintBrowser.ProductionTime = Время производства:
+BlueprintBrowser.Materials = Материалы:
+BlueprintBrowser.RequiredSkills = Требуемые навыки:
+BlueprintBrowser.PlanSkills = Спланировать навыки
+
+# Заголовки очереди плана
+Plan.Rank = Р
+Plan.SPPerHour = SP/ЧАС
+Plan.Level = УРОВЕНЬ
+
+# Очередь
+Queue.NoSkillsInTraining = В обучении нет навыков
+Queue.SkillsInQueue = Навыков в очереди
+Queue.EndsIn = Закончится через
+Queue.EndsOn = Закончится
+Queue.ExportCsv = Экспорт в CSV
+
+# Эндпоинты ESI
+Endpoints.Title = Эндпоинты ESI
+Endpoints.Description = Выбери, какие данные загружать для этого персонажа.
+Endpoints.EnableAll = Включить все
+Endpoints.DisableAll = Отключить все
+
+# Боковая панель
+Sidebar.Add = Добавить
+Sidebar.AddSkills = Добавить навыки
+Sidebar.Plan = План
+
+# Списки — общие строки панели
+ListView.GroupBy = Группировка:
+ListView.Filter = Фильтр:
+ListView.SearchAssets = Поиск имущества...
+ListView.SearchContracts = Поиск контрактов...
+ListView.SearchMarketOrders = Поиск рыночных ордеров...
+ListView.SearchContacts = Поиск контактов...
+ListView.SearchMail = Поиск почты...
+ListView.SearchKills = Поиск убийств...
+ListView.SearchStandings = Поиск отношений...
+ListView.SearchWalletJournal = Поиск в журнале...
+ListView.SearchNotifications = Поиск уведомлений...
+ListView.SearchKillLog = Поиск в журнале убийств...
+ListView.SearchTransactions = Поиск транзакций...
+ListView.SearchIndustryJobs = Поиск промышленных заданий...
+ListView.SearchResearch = Поиск исследовательских очков...
+
+# Списки — приглашения включить
+ListView.EnableToFetch = Включи, чтобы начать загрузку данных из EVE Online.
+ListView.ScopeNotAuthorized = Право ESI не авторизовано
+ListView.ScopeNotAuthorizedDesc = Этот персонаж авторизован без нужного права.\nАвторизуй его заново через «Файл → Управление персонажами», чтобы включить функцию.
+ListView.EnableAssets = Отслеживание имущества для этого персонажа не включено.
+ListView.EnableAssetBtn = Включить отслеживание имущества
+ListView.EnableMarketOrders = Отслеживание рыночных ордеров не включено.
+ListView.EnableMarketOrderBtn = Включить отслеживание ордеров
+ListView.EnableContracts = Отслеживание контрактов не включено.
+ListView.EnableContractBtn = Включить отслеживание контрактов
+ListView.EnableIndustry = Отслеживание промышленных заданий не включено.
+ListView.EnableIndustryBtn = Включить отслеживание заданий
+ListView.EnableMail = Почта для этого персонажа не включена.
+ListView.EnableMailBtn = Включить почту
+ListView.EnableNotifications = Уведомления не включены.
+ListView.EnableNotificationsBtn = Включить уведомления
+ListView.EnableKillLog = Журнал убийств не включён.
+ListView.EnableKillLogBtn = Включить журнал убийств
+ListView.EnablePlanetary = Планетарная промышленность не включена.
+ListView.EnablePlanetaryBtn = Включить планетарную промышленность
+ListView.EnableResearch = Исследовательские очки не включены.
+ListView.EnableResearchBtn = Включить исследовательские очки
+ListView.EnableContacts = Контакты не включены.
+ListView.EnableContactsBtn = Включить контакты
+ListView.EnableStandings = Отношения не включены.
+ListView.EnableStandingsBtn = Включить отношения
+ListView.EnableMedals = Медали не включены.
+ListView.EnableMedalsBtn = Включить медали
+ListView.EnableLP = Очки лояльности не включены.
+ListView.EnableLPBtn = Включить очки лояльности
+ListView.EnableEmployment = История занятости не включена.
+ListView.EnableEmploymentBtn = Включить историю занятости
+ListView.EnableFW = Фракционные войны не включены.
+ListView.EnableFWBtn = Включить фракционные войны
+ListView.EnableWalletJournal = Журнал кошелька не включён.
+ListView.EnableWalletJournalBtn = Включить журнал кошелька
+ListView.EnableWalletTx = Транзакции кошелька не включены.
+ListView.EnableWalletTxBtn = Включить транзакции кошелька
+
+# Списки — пустые состояния
+ListView.NoAssets = Имущество не найдено
+ListView.NoAssetsDesc = Имущество появится здесь после загрузки данных.
+ListView.NoContracts = Контрактов нет
+ListView.NoContractsDesc = Под текущие фильтры контрактов нет. Попробуй изменить поиск или фильтры.
+ListView.NoKillLog = Записей в журнале убийств нет
+ListView.NoKillLogDesc = Данные об убийствах и потерях появятся здесь, когда будут доступны из ESI.
+ListView.NoLoyalty = Очков лояльности нет
+ListView.NoLoyaltyDesc = Очки лояльности от NPC-корпораций появятся здесь
+ListView.NoMail = Писем нет
+ListView.NoMailDesc = Письма из EVE Online появятся здесь
+ListView.NoMedals = Медалей нет
+ListView.NoMedalsDesc = Этому персонажу ещё не вручали медалей
+ListView.NoStandings = Отношений не найдено
+ListView.NoStandingsDesc = У персонажа нет отношений или они не проходят фильтр
+ListView.NoJournal = Записей в журнале нет
+ListView.NoJournalDesc = Записи журнала кошелька появятся здесь, когда будут доступны
+ListView.NoTransactions = Транзакций нет
+ListView.NoTransactionsDesc = Транзакции кошелька появятся здесь, когда будут доступны
+ListView.NoNotifications = Уведомлений нет
+ListView.SelectMail = Выбери письмо для чтения
+ListView.BackToList = ← Назад к списку
+
+# Списки — варианты группировки
+ListView.Location = Местоположение
+ListView.Region = Регион
+ListView.Category = Категория
+ListView.Container = Контейнер
+ListView.NoGrouping = Без группировки
+ListView.Status = Статус
+ListView.ContractType = Тип контракта
+ListView.IssueDate = Дата выдачи
+ListView.StartLocation = Начальная точка
+ListView.HideInactive = Скрыть неактивные
+ListView.All = Все
+ListView.Character = Персонаж
+ListView.Corporation = Корпорация
+ListView.NoGroup = Без группы
+ListView.Group = Группа
+ListView.ContactGroup = Группа контактов
+ListView.StandingBracket = Диапазон отношений
+ListView.KillsLosses = Убийства / Потери
+ListView.Date = Дата
+ListView.ShipType = Тип корабля
+ListView.SentDate = Дата отправки
+ListView.Sender = Отправитель
+ListView.Subject = Тема
+ListView.Recipient = Получатель
+ListView.CorpAlliance = Корп./Альянс
+ListView.GroupLabel = Группа:
+ListView.TypeLabel = Тип:
+
+# Заголовки колонок — рыночные ордера
+Column.Item = Предмет
+Column.Station = Станция
+Column.UnitPrice = Цена за штуку
+Column.TotalPrice = Общая цена
+Column.InitialVol = Начальный объём
+Column.Remaining = Остаток
+Column.Duration = Длительность
+Column.Issued = Выдан
+Column.Expires = Истекает
+
+# Заголовки колонок — контракты
+Column.Contract = Контракт
+Column.Type = Тип
+Column.Status = Статус
+Column.Issuer = Выставил
+Column.Assignee = Исполнитель
+Column.Price = Цена
+
+# Заголовки колонок — промышленные задания
+Column.Activity = Действие
+Column.State = Состояние
+Column.Blueprint = Чертеж
+Column.Output = Продукт
+Column.Location = Местоположение
+Column.Runs = Раны
+Column.Cost = Стоимость
+Column.InstallDate = Дата установки
+Column.EndDate = Дата окончания
+
+# Заголовки колонок — исследовательские очки
+Column.Agent = Агент
+Column.Level = Уровень
+Column.Field = Область
+Column.CurrentRP = Текущие RP
+Column.PointsPerDay = Очков/день
+Column.StartDate = Дата начала
+
+# Заголовки колонок — планеты
+Column.Planet = Планета
+Column.PlanetType = Тип планеты
+Column.PinType = Тип постройки
+Column.Content = Содержимое
+Column.Quantity = Количество
+Column.Expiry = Истекает
+Column.SolarSystem = Солнечная система
+
+# Заголовки колонок — транзакции кошелька
+Column.Date = Дата
+Column.Credit = Зачисление
+Column.Client = Клиент
+
+# Контекстное меню
+ContextMenu.CopyItemName = Копировать название предмета
+ContextMenu.CopyStation = Копировать станцию
+ContextMenu.ExportCsv = Экспорт в CSV...
+ContextMenu.CopyContractInfo = Копировать информацию о контракте
+ContextMenu.CopyIssuer = Копировать выставившего
+ContextMenu.CopyBlueprintName = Копировать название чертежа
+ContextMenu.CopyOutput = Копировать продукт
+ContextMenu.CopyAgent = Копировать агента
+ContextMenu.CopyField = Копировать область
+ContextMenu.CopyPlanet = Копировать планету
+ContextMenu.CopySolarSystem = Копировать солнечную систему
+ContextMenu.CopyClient = Копировать клиента
+
+# Боковая панель плана
+Plan.AlreadyOptimal = Уже оптимально
+Plan.Analyzing = Анализ…
+Plan.Current = Сейчас:
+Plan.RemapTo = Чтобы сэкономить {0}, сделай ремап на:
+Plan.ChangeAttrsTo = Изменить атрибуты на:
+Plan.RemapAvailable = Ремап доступен
+Plan.RemapInDays = Ремап через {0} дн.
+
+# О программе
+About.Title = О EveLens
+About.Subtitle = Character intelligence for EVE Online. Основано на 20 годах работы сообщества.
+About.Trademark = EVE Online и все связанные логотипы — торговые марки CCP hf.
+About.FlySafe = Fly safe. o7
+
+# Диалог добавления персонажа
+AddChar.Title = Добавить персонажа
+AddChar.SignIn = Войти через EVE Online
+AddChar.SignInDesc = Откроется браузер со страницей безопасного входа CCP. EveLens никогда не видит твой пароль.
+AddChar.SignInBtn = Войти через EVE
+AddChar.Waiting = Ожидание входа...
+AddChar.WaitingDesc = Заверши вход в браузере и вернись сюда.
+AddChar.CharacterName = Имя персонажа
+AddChar.AddedSuccessfully = Успешно добавлен
+AddChar.AddedEarlier = Добавлены ранее в этой сессии:
+AddChar.AddAnother = + Добавить ещё
+AddChar.AuthFailed = Авторизация не удалась
+AddChar.ErrorOccurred = Произошла ошибка.
+AddChar.TryAgain = Попробовать снова
+
+# Диалог сравнения персонажей
+CharCompare.Title = Сравнение навыков персонажей
+CharCompare.SelectCharacters = Выбери персонажей для сравнения
+CharCompare.DifferencesOnly = Только различия
+CharCompare.EmptyTitle = Выбери хотя бы 2 персонажей для сравнения
+CharCompare.EmptyDesc = Нажми кнопку + выше, чтобы добавить персонажей
+CharCompare.SaveSet = Сохранить набор
+CharCompare.LoadSet = Загрузить набор
+CharCompare.SetNamePlaceholder = Название сравнения...
+CharCompare.NoSavedSets = Сохранённых сравнений пока нет
+
+# Диалог создания пустого персонажа
+CreateBlank.Title = Создать пустого персонажа
+CreateBlank.Header = Создать локального персонажа для планирования
+CreateBlank.Name = Имя
+CreateBlank.NameWatermark = Введи имя персонажа...
+CreateBlank.Race = Раса
+CreateBlank.StartingSkills = Стартовые навыки
+
+# Диалог диагностического потока
+Diag.Title = Диагностический поток
+Diag.Filter = Фильтр:
+Diag.FilterAll = Всё
+Diag.FilterEsi = Запросы ESI
+Diag.FilterEvents = События
+Diag.FilterWarnings = Предупреждения/ошибки
+Diag.FilterHealth = Состояние
+Diag.FilterScheduler = Планировщик
+Diag.Clear = Очистить
+Diag.AutoScroll = Автопрокрутка
+Diag.Listening = Прослушивание...
+
+# Редактор прав ESI
+EsiScope.Title = Редактор прав ESI
+EsiScope.Header = Выбор прав ESI
+EsiScope.Description = Отметь группы функций и отдельные права для запроса. Навыки и очередь обучения нужны всегда.
+EsiScope.SelectAll = Выбрать все
+EsiScope.ClearAll = Снять все
+EsiScope.Ok = ОК
+
+# Конструктор доктрин (дополнительно)
+Doctrine.StatusStart = Выбери или создай шаблон, чтобы начать
+Doctrine.NoTemplateSelected = Шаблон не выбран
+
+# Редактор наборов имплантов
+ImplantSet.Title = Редактор наборов имплантов
+ImplantSet.ImplantSets = Наборы имплантов
+ImplantSet.NewCustom = Новый свой
+ImplantSet.Rename = Переименовать
+ImplantSet.SelectSet = Выбери набор имплантов
+
+# Диалог управления группами
+ManageGroups.Title = Управление группами персонажей
+ManageGroups.Groups = Группы
+ManageGroups.GroupsHint = Клик по группе меняет порядок участников. ◀ ▶ — порядок групп. ✏ — переименовать, ✕ — удалить.
+ManageGroups.MoveLeft = Переместить группу влево
+ManageGroups.MoveRight = Переместить группу вправо
+ManageGroups.NewGroup = + Новая группа
+ManageGroups.CharactersHint = Клик по ⇄ добавляет персонажа в группу. ✕ на метке убирает его. Каждый персонаж может быть только в одной группе.
+
+# Диалог управления планами
+ManagePlans.Title = Управление планами
+ManagePlans.Open = Открыть
+ManagePlans.New = Создать
+ManagePlans.Duplicate = Дублировать
+ManagePlans.Rename = Переименовать
+ManagePlans.Import = Импорт...
+ManagePlans.FromQueue = Из очереди
+ManagePlans.ColName = Название
+ManagePlans.ColSkills = Навыки
+ManagePlans.ColTrainingTime = Время обучения
+
+# Панель планет
+Planetary.WindowTitle = Панель планет (бета)
+Planetary.Title = Панель планет
+Planetary.NeedsAttention = Требует внимания
+Planetary.SearchCharacters = Поиск персонажей...
+
+# Диалог ремапа
+Remap.Title = Настройка атрибутов ремапа
+Remap.NeuralRemap = Нейронный ремап
+
+# Диалог созвездия навыков
+Constellation.Title = Созвездие навыков
+Constellation.Heading = СОЗВЕЗДИЕ НАВЫКОВ
+Constellation.Trained = Изучено
+Constellation.Untrained = Не изучено
+Constellation.Training = Изучается
+Constellation.ShowAllLabels = Показать все подписи
+Constellation.HideLabels = Скрыть подписи
+Constellation.Level = УРОВЕНЬ
+Constellation.Prerequisites = ПРЕРЕКВИЗИТЫ
+Constellation.ControlsHint = Колесо — масштаб  ·  Перетаскивание — сдвиг  ·  Клик по звезде — подробности
+
+# Скилл-ферма (дополнительно)
+SkillFarm.HelpTip = Как это работает:\n\n• Отметь персонажей как фермеров через «+ Добавить персонажа»\n• Персонажи с 5M+ SP могут извлечь 500K SP в большой инжектор\n• Экстракторы покупаются, инжекторы продаются — разница и есть прибыль\n• Месячная экономика считает, что персонажи учатся с текущими имплантами\n• «Продавать через» показывает оптимальный налог, если все инжекторы продавать одним персонажем\n• Стоимость Омеги = 500 PLEX × число аккаунтов в месяц\n• Цены живые из Jita (ESI)
+SkillFarm.ReadyOnly = Только готовые
+SkillFarm.SearchCharacters = Поиск персонажей...
+SkillFarm.NoFarmChars = Фермерские персонажи не выбраны
+SkillFarm.NoFarmCharsDesc = Нажми «+ Добавить персонажа», чтобы отметить персонажей как скилл-ферму
+
+# Диалог «Что нового»
+WhatsNew.Title = Что нового в EveLens
+
+# Клоны
+Clones.JumpClones = Прыжковые клоны
+
+# История занятости
+Employment.Timeline = Хронология
+Employment.List = Список
+Employment.Current = Текущая
+
+# Фракционные войны
+FW.Statistics = Статистика фракционных войн
+FW.Kills = Убийства
+FW.VictoryPoints = Очки победы
+
+# Заголовок персонажа (статус аккаунта)
+Header.ChangeStatusTip = Клик, чтобы изменить статус аккаунта
+Header.EmulateAlpha = Имитировать Альфу
+Header.EmulateOmega = Имитировать Омегу
+
+# Главное окно — строка состояния
+Status.EveTime = Время EVE
+Status.Server = Сервер
+Status.ServerOnline = В сети
+Status.ServerOffline = Не в сети
+Status.ServerUnknown = Неизвестно
+Status.EsiActivityTip = Время с момента последнего ответа ESI
+Status.NextUpdateTip = Отсчёт до следующей плановой загрузки данных ESI. У эндпоинтов свои таймеры кэша (обычно 5–60 мин) — это не частота опроса.
+
+# Главное окно — полоса персонажей
+Strip.Overview = Обзор
+Strip.OverviewTip = Обзор персонажей
+Strip.ScrollLeft = Прокрутить влево
+Strip.ScrollRight = Прокрутить вправо
+Strip.Add = Добавить
+Strip.AddTip = Добавить персонажа
+Overview.Training = обучение
+Overview.FolderPilots = {0} пилотов
+Overview.FolderTip = Клик, чтобы развернуть. Перетащи карточку персонажа сюда, чтобы добавить его в группу.
+Overview.SortCustom = Свой порядок
+Overview.SortName = По имени
+Overview.SortSP = По очкам навыков
+Overview.SortTraining = Требуют внимания
+Overview.DensityCompact = Компактно
+Overview.DensityComfortable = Свободно
+Overview.MenuRename = Переименовать
+Overview.MenuMoveLeft = Сдвинуть влево
+Overview.MenuMoveRight = Сдвинуть вправо
+Overview.MenuDeleteGroup = Удалить группу (персонажи остаются)
+Overview.HeaderTip = Клик — свернуть или развернуть. Двойной клик — переименовать. Правый клик — больше.
+Overview.GestureTip = Подсказка: правый клик по персонажу добавляет его в группу. Правый клик по имени группы — переименовать, переставить или удалить. В режиме сортировки карточки можно перетаскивать между группами.
+Overview.GotIt = Понятно
+Overview.ReorderHint = Тяни, чтобы изменить порядок. Брось карточку НА другую, чтобы объединить в группу. Вытащи из группы, чтобы убрать. По завершении нажми «Готово».
+Overview.DragHint = Брось на карточку, чтобы сгруппировать
+Overview.ReorderSwitchesToCustom = Переключает сортировку на свой порядок, чтобы можно было перетаскивать и группировать карточки
+Overview.MenuAddToGroup = Добавить в группу
+Overview.MenuNewGroup = Новая группа...
+Overview.NewGroupTitle = Новая группа
+Overview.GroupNameWatermark = Название группы, например «Майнеры»
+Overview.CreateGroup = Создать
+Overview.GroupNameRequired = Введи название группы.
+Overview.GroupNameTaken = Это название уже занято.
+Overview.MenuRemoveFromGroup = Убрать из группы
+Overview.MenuDeleteCharacter = Удалить персонажа...
+
+# Главное окно — приватность
+Privacy.ButtonTip = Режим приватности — скрыть чувствительные значения для скриншотов
+Privacy.Mode = Режим приватности
+Privacy.CharacterName = Имя персонажа
+Privacy.CorpAlliance = Корп. / Альянс
+Privacy.IskBalance = Баланс ISK
+Privacy.SkillPoints = Очки навыков
+Privacy.TrainingQueue = Очередь обучения
+Privacy.Remaps = Ремапы
+Privacy.ToggleAll = Переключить всё
+
+# Главное окно — журнал активности
+Activity.Title = Журнал активности
+Activity.MarkRead = Отметить прочитанным
+Activity.Clear = Очистить
+Activity.Empty = Недавней активности нет
+
+# Меню инструментов (дополнительно)
+Menu.Tools.PlanetaryDash = Панель планет
+
+# Редактор планов — карточки, панель деталей, меню, оптимизатор
+PlanEditor.Cost = Стоимость
+PlanEditor.Goal = Цель
+PlanEditor.ImportFitMenu = Импорт фита ▾
+PlanEditor.ExportMenu = Экспорт ▾
+PlanEditor.TrainingLabel = Обучение:
+PlanEditor.SpHrLabel = SP/час:
+PlanEditor.PrerequisitesNoColon = Пререквизиты
+PlanEditor.Notes = Заметки
+PlanEditor.AddNote = Добавить заметку...
+PlanEditor.TrainingTimeCard = Время обучения
+PlanEditor.ToggleSidebar = Показать/скрыть панель
+PlanEditor.GroupByAttrTip = Упорядочить план по основному атрибуту для оптимального ремапа
+PlanEditor.GroupByPriorityTip = Разбить план на приоритетные полосы — 1 изучается первой. Пререквизиты всегда идут перед тем, что их требует.
+PlanEditor.PriorityHeaderTip = Приоритет навыка (1 — высший). Правый клик по навыку меняет его.
+PlanEditor.PriorityBandFmt = ПРИОРИТЕТ {0}
+PlanEditor.PriorityChipTipFmt = Приоритет {0} — правый клик, чтобы изменить
+PlanEditor.RemapPointHint = Точка ремапа — правый клик для настройки
+PlanEditor.RemapBandTip = Здесь нейронный ремап. Поставь атрибуты на: {0}
+PlanEditor.RemapAt = Ремап в {0}
+PlanEditor.AutoOptimizeRemaps = Автооптимизация всех точек ремапа
+PlanEditor.ViewDetails = Подробности
+PlanEditor.RemapHere = Сделать ремап здесь
+PlanEditor.RemapHereTip = Вставить нейронный ремап перед этим навыком. Атрибуты оптимизируются автоматически; правый клик снова — изменить или убрать.
+PlanEditor.OptimizeAttributes = Оптимизировать атрибуты...
+Optimizer.Title = Оптимизация атрибутов
+Optimizer.Heading = Оптимизатор атрибутов
+Optimizer.Subtitle = Находит лучший нейронный ремап для этого плана. Ничего не изменится, пока не нажмёшь «Применить».
+Optimizer.Strategy = Стратегия
+Optimizer.StrategyWholePlan = Один ремап
+Optimizer.StrategyAutoPlace = Самый быстрый график (рекомендуется)
+Optimizer.ApplyToPlan = Применить оптимизированный график
+Optimizer.RemapBudget = Доступно ремапов: {0}
+Optimizer.Saves = экономит {0}
+Optimizer.AlreadyOptimal = Текущая настройка уже не хуже этой стратегии. Выигрыша нет.
+Optimizer.CurrentWithRemaps = {0} (с твоими ремапами)
+Optimizer.ResetRemaps = Убрать все ремапы
+Optimizer.ResetRemapsTip = Убрать все точки ремапа из плана и учиться только на текущих атрибутах.
+Optimizer.CloneState = Клон
+Optimizer.CloneAuto = Как есть
+Optimizer.SegmentStart = Ремап сейчас (начало плана)
+Optimizer.SegmentBefore = Ремап перед {0}
+Optimizer.Failed = Оптимизация не удалась: {0}
+PlanEditor.RemapPrefix = Ремап —
+PlanEditor.PlanToLevel = Планировать до уровня
+PlanEditor.MoveToTop = В начало
+PlanEditor.ChangePriority = Изменить приоритет
+PlanEditor.PriorityFmt = Приоритет {0}
+PlanEditor.RemoveRemapPoint = Убрать точку ремапа
+PlanEditor.InsertRemapPoint = Вставить точку ремапа
+PlanEditor.SetAttrsManually = Задать атрибуты вручную…
+PlanEditor.RemoveRemapPointLower = Убрать точку ремапа
+PlanEditor.Remove = Убрать
+PlanEditor.Downgrade = Понизить
+PlanEditor.ConfirmChange = Подтвердить изменение
+PlanEditor.TopImproved = Улучшение сверху:
+PlanEditor.Reanalyze = Пересчитать
+PlanEditor.HideManualAdjust = Скрыть ручную правку
+PlanEditor.AdjustManually = Править вручную
+PlanEditor.DragTimeImpact = Тяни, чтобы увидеть влияние на время
+PlanEditor.ResetToOptimal = Вернуть к оптимальному
+PlanEditor.ResetToCurrent = Вернуть к текущему
+PlanEditor.BrowseAddSkills = Просматривай и добавляй навыки в план обучения.
+PlanEditor.UseTabsToAdd = Используй вкладки «Навыки», «Корабли», «Предметы» или «Чертежи», чтобы добавить навыки в план.
+Splash.Starting = Запуск...
+Settings.UseDefaultTip = Сбросить свои учётные данные и использовать встроенные умолчания EveLens
+
+# Автообновление
+AutoUpdate.Title = Автоматические обновления
+AutoUpdate.Heading = Держать EveLens в актуальном состоянии автоматически?
+AutoUpdate.Body = EveLens и так проверяет новые версии и скачивает их в фоне. С автообновлением скачанное обновление ставится тихо при закрытии, а следующий запуск просто открывает новую версию. Если не нужно — EveLens только уведомит, и обновление ставится вручную.
+AutoUpdate.ChangeAnytime = Это можно изменить в любой момент в «Настройки > Данные». Спросим только один раз.
+AutoUpdate.OptIn = Обновлять автоматически
+AutoUpdate.NotifyOnly = Только уведомлять
+Optimizer.BoosterActive = Активен бустер атрибутов, поэтому твои текущие атрибуты выше любого ремапа. Предложение рассчитано на состояние после бустера — сравни снова, когда он закончится.
+SkillFarm.PerAccount = Персонажей / аккаунт:
+Optimizer.Current = Сейчас
+Optimizer.Optimized = Оптимизировано
+Optimizer.SaveFasterFmt = Экономия {0} · быстрее на {1:F0}%
+Optimizer.FinishFmt = Завершение {0:MMM d, yyyy}
+Optimizer.RemapsAvailFmt = Доступно ремапов: {0} · {1} обычных + {2} бонусных
+Optimizer.ProposedSchedule = Предлагаемый график
+Optimizer.RemapDetails = Детали ремапа
+Optimizer.NothingChanges = Ничего не изменится, пока не применишь график.
+Optimizer.KeepCurrent = Оставить текущие атрибуты
+Optimizer.KeepCurrentWhy = Эти {0} навыков и так хорошо учатся на твоих атрибутах — ремап на них не тратится.
+Optimizer.RemapBeforeFmt = Ремап перед {0}
+Optimizer.WhyHere = Почему здесь?
+Optimizer.WhyHereFmt = Обучение с упором на {0} здесь заканчивается. Остальным {1} навыкам больше всего помогает {2}.
+Optimizer.SegmentLength = Длина сегмента
+Optimizer.RemapsUsed = Использовано ремапов
+Optimizer.OfFmt = {0} из {1}
+Optimizer.StartsAfter = Начинается после
+Optimizer.ViewAffected = Показать затронутые навыки
+Optimizer.PlanStart = начало плана
+Optimizer.SkillsDurFmt = {0} навыков · {1}
+Optimizer.TimeSavedTotal = Сэкономлено времени
+Optimizer.WhyHereStartFmt = Обучение начинается с ремапа: всем {0} навыкам в этом блоке больше всего помогает {1}.
+PlanEditor.Optimized = Оптимизировано
+PlanEditor.CouldSaveFmt = экономия {0}
+PlanEditor.RemapBeforeBanner = РЕМАП ПЕРЕД {0}
+PlanEditor.CurrentAttrBanner = ТЕКУЩИЕ АТРИБУТЫ
+PlanEditor.SelectedSkill = Выбранный навык
+PlanEditor.InThisPlan = В этом плане
+PlanEditor.Completes = Завершается
+PlanEditor.TrainingRate = Скорость обучения
+PlanEditor.Unlocks = Открывает
+PlanEditor.RemapBudgetLine = Точек ремапа в плане: {0} · осталось потратить: {1}
+PlanEditor.ClearPlanConfirm = Да, очистить всё
+PlanEditor.ClearPlanAsk = Убрать все {0} навыков из плана? Это нельзя отменить.
+PlanEditor.SetTargetLevelFmt = Задать целевой уровень {0}
+PlanEditor.OptimizedCloneFmt = Оптимизировано для клона {0}
+PlanEditor.CouldSaveCloneFmt = экономия {0} (клон {1})
+PlanEditor.RemapsScheduledFmt = Запланировано ремапов: {0}
+PlanEditor.RemapsAllUsed = Все доступные ремапы использованы
+PlanEditor.RemapsRemainingFmt = осталось {0}
+PlanEditor.RemapsNoneFmt = Ремапы не запланированы · доступно {0}
+PlanEditor.LocateInPlan = Найти в плане
+PlanEditor.MoreFmt = +{0} ещё
+PlanEditor.PlanComposition = Состав плана — по цветному сегменту на цепочку навыков, ширина пропорциональна времени обучения
+PlanEditor.ReviewOptimization = Проверить оптимизацию
+PlanEditor.BookBadge = КНИГА
+PlanEditor.RemapStale = ремап больше не подходит этому блоку, проверь оптимизацию
+Doctrine.ShowOnlyMissing = Только недостающие
+Doctrine.MissingSpFmt = не хватает {0} SP
+MacInstall.Title = EveLens не может обновиться здесь
+MacInstall.Heading = macOS запускает заблокированную копию EveLens
+MacInstall.Body = Поскольку EveLens не был установлен перетаскиванием в «Программы» через Finder, macOS Gatekeeper запускает его из временной копии только для чтения (App Translocation). Обновления скачиваются, но установиться не могут — номер версии никогда не изменится.\n\nEveLens может исправить это сейчас: он поместит себя в «Программы», снимет флаг безопасности и перезапустится. Больше ничего не изменится.
+MacInstall.Fix = Исправить и перезапустить
+MacInstall.NotNow = Не сейчас
+MacInstall.HealFailed = Исправление не завершилось. Закрой EveLens, перетащи EveLens.app в папку «Программы» через Finder и запусти оттуда.
+MacInstall.UpdateRefused = EveLens запущен из копии только для чтения (App Translocation), поэтому обновление не может установиться. Используй исправление при запуске либо перетащи EveLens.app в «Программы» через Finder и перезапусти — тогда скачанное обновление установится само.
+
+# Перемещение по плану
+PlanEditor.MoveUp = Переместить вверх
+PlanEditor.MoveDown = Переместить вниз
+PlanEditor.RemoveFromPlan = Убрать из плана
+
+# --- Добавлено вместе с инжекторами, сайтами ВХ и учётом Omega ---
+PlanEditor.InjectorsCost.Title = Стоимость плана в инжекторах
+PlanEditor.InjectorsCost.NoDeficit = Этому плану инжекторы не нужны.
+PlanEditor.InjectorsCost.SourceLive = Продажа Jita 4-4
+PlanEditor.InjectorsCost.SourceFallback = Оценка по умолчанию — ESI недоступен
+PlanEditor.InjectorsCost.SitesTitle = Сколько сайтов фармить
+PlanEditor.InjectorsCost.NoSites = Отметьте хотя бы один класс, чтобы увидеть план сайтов.
+PlanEditor.InjectorsCost.WavesTitle = Волны
+PlanEditor.InjectorsCost.LootTitle = Синий лут
+PlanEditor.InjectorsCost.TotalsTitle = Итоги
+PlanEditor.InjectorsCost.CapitalTitle = Капитальная эскалация
+Omega.MenuItem = Указать срок Omega…
+Omega.SetTitle = Срок Omega истекает
+Omega.SetHint = ESI не сообщает состояние подписки, поэтому введите последний день Omega в формате гггг-мм-дд.
+Omega.Clear = Очистить
+Omega.DaysLeftFmt = Ω {0} дн.
+Omega.Expired = Ω истекла

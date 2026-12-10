@@ -63,6 +63,11 @@ namespace EveLens.Common.Services
             new LanguageInfo("zh-CN", "简体中文 (Simplified Chinese)", hasSdeNames: true),
             new LanguageInfo("ko",    "한국어 (Korean)",                hasSdeNames: true,
                 localizedGameNamesDefault: false),
+            // Russian: UI strings and the SDE-name datafile both ship with the app.
+            // CCP's Russian export translates skills (~5.7k names) but leaves most
+            // ship and item names in English, so players still see "Rifter", not
+            // "Рифтер" — which is how RU pilots navigate anyway.
+            new LanguageInfo("ru",    "Русский (Russian)",              hasSdeNames: true),
         };
 
         /// <summary>Locale codes of every supported language, in display order.</summary>
