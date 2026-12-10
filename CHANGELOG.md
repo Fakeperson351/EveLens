@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Added
+
+- Russian localization. All 814 UI strings are translated in `ui-strings-ru.txt`, and `eve-translations-ru.xml.gzip` adds 5,742 type names and 1,474 group names generated from CCP's SDE, so skills and their groups read in Russian. Russian joins English, Simplified Chinese and Korean in the language picker. Ship and item names stay English because CCP's Russian export does not translate them, which matches how RU pilots navigate.
 
 ## [1.5.5] - 2026-11-26
 ### Changed
