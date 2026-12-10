@@ -6,6 +6,7 @@
 using System.ComponentModel;
 using Avalonia;
 using Avalonia.Media;
+using EveLens.Common.Services;
 using EveLens.Common.ViewModels;
 
 namespace EveLens.Avalonia.ViewModels
@@ -50,7 +51,7 @@ namespace EveLens.Avalonia.ViewModels
             : CategoryBrush;
 
         public string CountText => Node.IsLeaf ? "" : $"({Node.VisibleChildren.Count})";
-        public string StatusText => Node.IsLeaf ? (Node.CanUse ? "Can Use" : "") : "";
+        public string StatusText => Node.IsLeaf ? (Node.CanUse ? Loc.Get("Browser.CanUse") : "") : "";
 
         public IBrush StatusBrush => Node.CanUse ? CanUseStatusBrush : DefaultBrush;
 

@@ -943,3 +943,6 @@ Omega.SetHint = ESI 不提供订阅状态，请以 yyyy-MM-dd 输入欧米伽的
 Omega.Clear = 清除
 Omega.DaysLeftFmt = Ω {0} 天
 Omega.Expired = Ω 已到期
+
+# Ship/Item browser status
+Browser.CanUse = 可使用

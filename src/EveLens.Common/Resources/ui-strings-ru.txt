@@ -969,3 +969,6 @@ Omega.SetHint = ESI не сообщает состояние подписки, �
 Omega.Clear = Очистить
 Omega.DaysLeftFmt = Ω {0} дн.
 Omega.Expired = Ω истекла
+
+# Ship/Item browser status
+Browser.CanUse = Доступно

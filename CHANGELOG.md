@@ -14,6 +14,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - ESI polling no longer stalls a few minutes after startup. Character monitor tabs read their data context while handling a background-thread fetch event, which threw on every fetch and eventually stopped all polling; view subscriptions now run on the UI thread through the documented `SubscribeOnUI` helper (it did not exist in code before, so 47 subscriptions in 30 views were migrated to it).
+- The ship and item browsers no longer show English market group names such as "Battlecruisers" or "Advanced Battlecruisers" in a translated language, nor a wrong name where a market group happens to share its number with an inventory group. The bundled Russian datafile now covers both ID spaces, with the market group winning collisions, matching the Korean reference file (2,666 group names instead of 1,474).
+- The "Can Use" label in the ship and item browsers was hardcoded in English and ignored the selected language; it is now a translated string, "Доступно" in Russian.
 
 ## [1.5.5] - 2026-11-26
 ### Changed

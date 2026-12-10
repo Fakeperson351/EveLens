@@ -943,3 +943,6 @@ Omega.SetHint = ESI는 구독 상태를 제공하지 않습니다. yyyy-MM-dd �
 Omega.Clear = 지우기
 Omega.DaysLeftFmt = Ω {0}일
 Omega.Expired = Ω 만료됨
+
+# Ship/Item browser status
+Browser.CanUse = 사용 가능

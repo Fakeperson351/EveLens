@@ -977,3 +977,6 @@ Omega.SetHint = ESI does not report subscription state, so enter the last day of
 Omega.Clear = Clear
 Omega.DaysLeftFmt = Ω {0} d
 Omega.Expired = Ω expired
+
+# Ship/Item browser status
+Browser.CanUse = Can Use
